@@ -1,0 +1,45 @@
+{
+    "name": "04dhceshi",
+    "version": "1.0.0",
+    "description": "",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "_id": "04dhceshi@1.0.0",
+    "_nodeVersion": "16.14.2",
+    "_npmVersion": "8.5.0",
+    "dist": {
+        "integrity": "sha512-Xrb5dWgydheydwpKHjH3ti5O+pbOjOrr3d7zPTMMlp5GbFwChLIETgYTDw6sZTaNimvNHg/edHJu9UyiaySLwA==",
+        "shasum": "137507121648ed41554ce9ea5e9bd3607faff6f8",
+        "tarball": "https://registry.npmjs.org/04dhceshi/-/04dhceshi-1.0.0.tgz",
+        "fileCount": 3,
+        "unpackedSize": 3092,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEQCIDY/uRNIKwVQ5BbbuU1hA54uzxEFYGfjuFKMpf4E+CYtAiAdBA8g4VQ/xXsJtAsJ7EHI11NX7rCZ7ow+hBmqDys8tg=="
+            }
+        ],
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v4.10.10\r\nComment: https://openpgpjs.org\r\n\r\nwsFzBAEBCAAGBQJkGm/oACEJED1NWxICdlZqFiEECWMYAoorWMhJKdjhPU1b\r\nEgJ2VmoXGQ//UZWTSJP34Ioak/R87wrmn04M1r2SKFISZOtdGviQjd+B//46\r\nQn1i9HbyJp6Y42FX2Eml8gI5LvbTQ3zxJNHotI1Hf4atD7+/Itamrwzm71Ag\r\n6KIzBuH+lH8BbUEeMMWNipYNU6/ygKKka4yNs5mEtLNZvZGOa74CyDJSlgPa\r\nWNWwlXYq8ZnSqD2YBy1zCkBnDRdIkMx+/dR1niIRlJsJXfy0Kgl5dKttfs0V\r\ncxLs5XlFIdVoG8rMCil6vuZcf+UScd9X9znI/8L/QCUEdMAn95XZliEm6aR3\r\n6MW+lCUAhC7V4c3FZQcLXO8ZWEbFsugk9oYnBsyp9BSomCigyJFnqgM6WEqU\r\nK6PEEGg24x+5eMuN2UCVMcUwquOzoV09gUR2Ih5VXs+5dccsNHeZpZeGHYX6\r\n/DIplMAfopdEZR0DdgZlmSQKT9blHGU1logfPDHSeAcz+jbsxHUg4VetKijJ\r\nDa3xDt0TOgG68UYNPI2t8Aw8km5cxuCp06YqnLiJLjieq2lRFhwCPY+h5JuW\r\nZfVzsHQCq0w34wa7B1eUmF+vTdnhywZMxNlkHB8SBmczA/9tu2DORj5Rwxsy\r\nIMS5rW7AX7d91bk25G+Zn/iA1OUO6W/3RUnVjJO3+6Bt7AGRCm3U8l/5YjKh\r\nuLbfGFURLi2HIsPE4LMNw1OZfXLNDfV4vg4=\r\n=ao7M\r\n-----END PGP SIGNATURE-----\r\n"
+    },
+    "_npmUser": {
+        "name": "dehua1999",
+        "email": "1355386979@qq.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "dehua1999",
+            "email": "1355386979@qq.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/04dhceshi_1.0.0_1679454184624_0.3735380796630532"
+    },
+    "_hasShrinkwrap": false
+}

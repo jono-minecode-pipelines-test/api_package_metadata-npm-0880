@@ -1,0 +1,55 @@
+{
+    "name": "0650teqqly",
+    "version": "1.0.0",
+    "description": "Generated packages by Gassefals AI",
+    "main": "index.js",
+    "scripts": {
+        "test": "test"
+    },
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/Kafiirr/tampikober-framework.git"
+    },
+    "license": "ISC",
+    "keywords": [],
+    "dependencies": {
+        "0650teqqly": "1.0.0",
+        "tampikober-framework": "^1.1.0"
+    },
+    "_id": "0650teqqly@1.0.0",
+    "bugs": {
+        "url": "https://github.com/Kafiirr/tampikober-framework/issues"
+    },
+    "homepage": "https://github.com/Kafiirr/tampikober-framework#readme",
+    "_nodeVersion": "22.15.0",
+    "_npmVersion": "10.9.2",
+    "dist": {
+        "integrity": "sha512-RuTU1p0S2TPuH7juEWdQXwohs2qJGsmLQAhw7zjXlZmeIxW1KzqxhMzc7OIufUHKAjcjD7Yx3aaLyN4K4Ew7wQ==",
+        "shasum": "9266b9e25fffc03136292c1ef9d3a40ff2dfdd21",
+        "tarball": "https://registry.npmjs.org/0650teqqly/-/0650teqqly-1.0.0.tgz",
+        "fileCount": 2,
+        "unpackedSize": 997,
+        "signatures": [
+            {
+                "keyid": "SHA256:DhQ8wR5APBvFHLF/+Tc+AYvPOdTpcIDqOhxsBHRwC7U",
+                "sig": "MEYCIQC/7Xp+5gTpN1qfIU+4yew9uo1C01S0Xt04q5xWqpHLywIhALjT2dbbTurPS+9hZxEjZ3LDrLP+34FeYNrmlu4q7Nug"
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "kafir",
+        "email": "kafiirr.666@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "kafir",
+            "email": "kafiirr.666@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages-npm-production",
+        "tmp": "tmp/0650teqqly_1.0.0_1746842979589_0.8302823551881047"
+    },
+    "_hasShrinkwrap": false
+}

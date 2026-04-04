@@ -1,0 +1,48 @@
+{
+    "name": "05_wsm_utils",
+    "version": "1.2.0",
+    "description": "11",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [
+        "wsm"
+    ],
+    "author": {
+        "name": "wsm"
+    },
+    "license": "ISC",
+    "_id": "05_wsm_utils@1.2.0",
+    "_nodeVersion": "16.19.0",
+    "_npmVersion": "8.19.3",
+    "dist": {
+        "integrity": "sha512-FnLHjOFMKkCqefSaP/qJJMHt7R8fJun1KJirFz4HrNSboLNZamttjHrT2huilc+YwZ8loQsW1RNVUD6mBBaOrA==",
+        "shasum": "dd5605e46f3284bf5ef632ce4e140c626ba4e869",
+        "tarball": "https://registry.npmjs.org/05_wsm_utils/-/05_wsm_utils-1.2.0.tgz",
+        "fileCount": 4,
+        "unpackedSize": 475,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIFtj4v6jbKIRwtoyKu01MLOuJpB5JgXEt0UtSGWEvaq4AiEA8WWRS5KqbThWsTclVQgbUr+Y87r1gfvNTvZIx2nG55k="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "wsm14",
+        "email": "1073156711@qq.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "wsm14",
+            "email": "1073156711@qq.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/05_wsm_utils_1.2.0_1689243801266_0.5536864762225755"
+    },
+    "_hasShrinkwrap": false
+}

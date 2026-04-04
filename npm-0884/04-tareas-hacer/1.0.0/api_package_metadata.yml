@@ -1,0 +1,50 @@
+{
+    "name": "04-tareas-hacer",
+    "version": "1.0.0",
+    "description": "",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "dependencies": {
+        "colors": "^1.4.0",
+        "inquirer": "^8.2.0",
+        "uuid": "^8.3.2"
+    },
+    "_id": "04-tareas-hacer@1.0.0",
+    "_nodeVersion": "18.12.1",
+    "_npmVersion": "9.2.0",
+    "dist": {
+        "integrity": "sha512-VKDUzrd/BS7xb+WvMmIzXi8q7h8G+q6LGeUiQOq1HMlKFqVwaIkTTup5qw6SRbVH3zJK2mamgla3d5pXpKBb4w==",
+        "shasum": "970243ae97000e716b2836b5b62c8a34bbee53fc",
+        "tarball": "https://registry.npmjs.org/04-tareas-hacer/-/04-tareas-hacer-1.0.0.tgz",
+        "fileCount": 8,
+        "unpackedSize": 10165,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIQDEBozXySZEcBa5sXyOY2fp59P7h3ar7PHHdvylxP9NbAIgPJmYRFrkRuOAQ09aCcp5t7kycuB7rQwQiPjSDnbelXA="
+            }
+        ],
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v4.10.10\r\nComment: https://openpgpjs.org\r\n\r\nwsFzBAEBCAAGBQJkMqG0ACEJED1NWxICdlZqFiEECWMYAoorWMhJKdjhPU1b\r\nEgJ2VmrptA//VeJ5og22cGEucQ7DZhfR89uGGpzkiAgfbX/NcZ+bOrTShoLJ\r\ngGrXNLGuvRO8GZc/GIUgiDjq4t4IWZnr63MWuPyTg+b5jEG7ZewafYLv8zfP\r\n7oSdT1uEsTvGMUs9n+gQK2iF4tpvCA51aEXBRLsr/XBLpU2cHYUcV+7gI4HW\r\nG7v4Gof88lxsRFvf+IDqWB47R9WseF3rRQaGCi/lFmoAnvFfPuhCsbWdnoP2\r\nv5l7pMkNBCWSl2v8/AjqUAMYNYzrexm3ZPqVrKG/L7/U7et8mzvzLoRsdFOg\r\ndcbyx/yQoWKaxizMYisgSP9o6RX99P+jNNdFOXrFQNM2S05+aFJyVtoIX0JU\r\nv0Skws1DaBHoYXbO4a43l0CiIVk2lurb2GKKUtme2oTsuPP4m9EzTpX2ZodF\r\nnhhAhWj5dEGPO8Jz6X31skmflep9inIX3MjNXhkKKjBvenLzO9j6jtMRzDMu\r\nBB6NsnexWAQZepoULOUmG0qt6GSHduf/t1Em8E1AuJIHoJxdQXYCMej28fsv\r\nXMqK4kzTdmXJR1OqnG34ab3u9Uzj6PT7BnewMHMnvrTP2nD6pE68tbsjV6vh\r\napUoDg05EaHJVHh0W4/ezblGs1wXF6IHxkO4w+iJbJApXtslNN6Z709TMtmq\r\nceDA6H36oTfVM0eZZ8p3KAHzNs8tOfmLsX0=\r\n=a4m1\r\n-----END PGP SIGNATURE-----\r\n"
+    },
+    "_npmUser": {
+        "name": "diegoar92",
+        "email": "diegoalvarezruiz1@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "diegoar92",
+            "email": "diegoalvarezruiz1@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/04-tareas-hacer_1.0.0_1681039796461_0.16318631416488238"
+    },
+    "_hasShrinkwrap": false
+}

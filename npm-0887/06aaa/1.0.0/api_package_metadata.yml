@@ -1,0 +1,48 @@
+{
+    "name": "06aaa",
+    "version": "1.0.0",
+    "description": "",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "bin": {
+        "lyc": "index.js"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "_id": "06aaa@1.0.0",
+    "_nodeVersion": "14.15.0",
+    "_npmVersion": "6.14.8",
+    "dist": {
+        "integrity": "sha512-THJyOAXT8iVq20ioSVW2ixEBF0DiO+XyRSdy/YaKbH/gV/iBKJ8W6U17JEIjB10UB7DOD0efeqfEB8dw6PcaWg==",
+        "shasum": "050800cce84527f5bd25d092c7ae0727e238185e",
+        "tarball": "https://registry.npmjs.org/06aaa/-/06aaa-1.0.0.tgz",
+        "fileCount": 2,
+        "unpackedSize": 296,
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.13\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJfzuqtCRA9TVsSAnZWagAA7DEP/Rmm2c8cCG1xWpaPxeMA\n/oEH69CEaCF++cW2Mw2Yd6Xp30iX3S7UNeTeVI2KKLFGiwY5pDqHnQ/f9GFf\nJU/vBPhhXwFL8dU4sMh7UfQrgyPreMnvDtSLd2zg6v9YCLc08OAZMM1reLvg\nzx8PNd1uYmfbzI4lwROspsc32qVMItyzssnb1rdTuxFbMRMNNrI9gNmbKUAe\nL+XwEFaJykmhTsknZD9/8YuADBayPk8RSP2kzM/qvLzsxdHW8sWXEWvPYPBy\nfMuH1Y4cysiCO+R15coGGTs7aWBmca0RDyltKgxWVsDbLEBMZJrD5yaVndi+\nj/40P32ypuFsl7RNHdQ8+x2qVCN8HqXFtrbACVhF9rUiBqVi8wzOnaE8RfNY\nvNRDZHi4QxRWZbnS8Zvy1j+R1zMTMq3f42vCYcwk/TPB37zlvtckov0G2tQx\nqTbB/8sbwaaXyKMXtN6+CkaEO4rQ/lqXWDKaSigMVXzdxqtcOS0k2h7IOijg\nsIb/DFyJ8Iv26dQo5SJdM0pL2/RXprRD9K8B8UEzzKan3wfwv9m2mb2cCNEX\nTQ7TzimgjcHCQMucAi+LAqEwXTnEY+qZqQdot/YpwtTKIMEUkk5+8smfKxGE\nq0WpakpqhU9EqSyyzT4j1reX5ZsaNeQKxs1okyN+rcB1SYGdGjWxYPlNXWu+\nyr1u\r\n=Ds4W\r\n-----END PGP SIGNATURE-----\r\n",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEYCIQDmcyd0/Abu9RPE34XtXtiPQ+zV9eTchlY30iocTpUjVAIhALWejzxUekwrebVt94rSE5SxrSpRz5DqI2uTQQctrtAc"
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "lycfight",
+        "email": "1293669938@qq.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "lycfight",
+            "email": "1293669938@qq.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/06aaa_1.0.0_1607396012979_0.1571585168545191"
+    },
+    "_hasShrinkwrap": false
+}

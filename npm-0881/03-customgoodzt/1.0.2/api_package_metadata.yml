@@ -1,0 +1,48 @@
+{
+    "name": "03-customgoodzt",
+    "version": "1.0.2",
+    "description": "",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "dependencies": {
+        "lodash": "^4.17.21"
+    },
+    "_id": "03-customgoodzt@1.0.2",
+    "_nodeVersion": "16.13.0",
+    "_npmVersion": "8.1.0",
+    "dist": {
+        "integrity": "sha512-qT74D1UkER2EgJQtRR8i75HTohH2pNy1PHOxMbfow3/FZ4g6U3Yh9UJUFO3NQm4nssbMDVhx74tdSVJ65WAb1g==",
+        "shasum": "d9ca6da69cabcb285a0f07f240de2605ef5e8add",
+        "tarball": "https://registry.npmjs.org/03-customgoodzt/-/03-customgoodzt-1.0.2.tgz",
+        "fileCount": 2,
+        "unpackedSize": 531,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEYCIQDfzLxet6cWfx9Sj+1nSoC9o+fR+qeQTXKBCsH4peLqiQIhAPaz4Sk+kvcJDJtetb/6/DdwP1y4SAmyuCFDvWej3zAA"
+            }
+        ],
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v4.10.10\r\nComment: https://openpgpjs.org\r\n\r\nwsFzBAEBCAAGBQJjR71AACEJED1NWxICdlZqFiEECWMYAoorWMhJKdjhPU1b\r\nEgJ2VmpVhQ/+J0vk4zJrxqDhV4EdffyVNkw4F3eGIDDBrD9CcL7nBaiwBvU3\r\naCGYiWomhH/K1ytDdgvczSezWk45dezBcr05CXgyMeD9QcE+245/LF1JsjQN\r\nqc2q7/YzKkc0CvLCGD1rbEiTWLVlLOFrb5jD6Cq0xGfsmWHoXpGxV8bsQRiW\r\nRXP3t2+pFRzaRj+d7wLSVwadRd9WXvcNrU6y4OBgdYLjwRd7n4re5rUO6D6u\r\nFzBSj+Rn2Y8DVL+HaM+LLDzaD09163QOGdKNkTQyIuQ2uTw45SyDeXVXw+H8\r\nUnp6etIUDpfpujjDhVVEv37EFQNnMkpKZyKoeLnA8yLWzFHANDpac5P6qCD/\r\n0ZypT9dtIxOIO6TxLosp8W3zC4LbCS0TTwn+1wXw8ZWyaV+QhC+jD7lfeKVL\r\npbWZxd21gk1FYFbNi9VCcvwxoH1rOgWdIi9Ws9otngY/Hh6cRsAk1IQEp708\r\niYRBAONHQ2APhBlf/Xd1Wg1+LZCqgTHq7GrGFXzkVlvAKMG+gmyy6CORX+IJ\r\nRdTuDO99v0SkwwtXCuOxeVqT7z7thO1byQtNo094MIrgm/20AzrUElMCSNhK\r\n+e9lEKocOndcuEEZturPElRjcVZA8L/cdzrvoBuILJT9lrCKMqTXNfeI/YJg\r\na1Ky+B3GPJ96otcu408VYRwqecVuMMprnks=\r\n=fkhP\r\n-----END PGP SIGNATURE-----\r\n"
+    },
+    "_npmUser": {
+        "name": "goodmfk",
+        "email": "785875395@qq.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "goodmfk",
+            "email": "785875395@qq.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/03-customgoodzt_1.0.2_1665645888246_0.4378939243351001"
+    },
+    "_hasShrinkwrap": false
+}
