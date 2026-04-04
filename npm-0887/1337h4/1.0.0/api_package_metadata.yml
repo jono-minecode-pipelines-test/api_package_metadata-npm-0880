@@ -1,0 +1,43 @@
+{
+    "name": "1337h4",
+    "version": "1.0.0",
+    "author": "",
+    "license": "ISC",
+    "_id": "1337h4@1.0.0",
+    "maintainers": [
+        {
+            "name": "saymenn",
+            "email": "ben.aymen.1337@gmail.com"
+        }
+    ],
+    "dist": {
+        "shasum": "964fe36a401165efda9901e6098d6c6a99444463",
+        "tarball": "https://registry.npmjs.org/1337h4/-/1337h4-1.0.0.tgz",
+        "fileCount": 1,
+        "integrity": "sha512-2mJypHpcZNzxlutNLI1t3TN85nxA2EaE514s6L4zRO8e9bLHWez8Uu4CCswkKmLv+xMd3tczCJUT/mqH+7H9xw==",
+        "signatures": [
+            {
+                "sig": "MEUCICkip+PTbD+lZH5l0EJomOjIb/Fgac9Dk0AM4K6JQNDdAiEAm/ufH1v1JqGAzBxwHowpZpOKYzRuqjaxR/uEZi2Hglw=",
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA"
+            }
+        ],
+        "unpackedSize": 202
+    },
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "_npmUser": {
+        "name": "saymenn",
+        "email": "ben.aymen.1337@gmail.com"
+    },
+    "_npmVersion": "9.2.0",
+    "description": "",
+    "directories": {},
+    "_nodeVersion": "18.20.1",
+    "_hasShrinkwrap": false,
+    "_npmOperationalInternal": {
+        "tmp": "tmp/1337h4_1.0.0_1731357635998_0.6215999637867744",
+        "host": "s3://npm-registry-packages"
+    }
+}

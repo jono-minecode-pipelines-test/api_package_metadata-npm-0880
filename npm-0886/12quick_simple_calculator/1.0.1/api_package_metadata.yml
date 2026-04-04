@@ -1,0 +1,55 @@
+{
+    "name": "12quick_simple_calculator",
+    "version": "1.0.1",
+    "description": "A simple calculator using TypeScript, Node.js and Inquirer ",
+    "main": "index.js",
+    "type": "module",
+    "bin": {
+        "12quick_simple_calculator": "index.js"
+    },
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": {
+        "name": "Mathan Kumar"
+    },
+    "license": "MIT",
+    "dependencies": {
+        "inquirer": "^9.2.16"
+    },
+    "devDependencies": {
+        "@types/inquirer": "^9.0.7"
+    },
+    "_id": "12quick_simple_calculator@1.0.1",
+    "_nodeVersion": "20.11.0",
+    "_npmVersion": "10.2.4",
+    "dist": {
+        "integrity": "sha512-ygODW8NU1z1JTAgpkWQVZo1LQx2aF7RwG1f1WipgP5YwonbiIpNgOV4y+keUNZSKZwPEUcOntTVnG1eZiCmnJQ==",
+        "shasum": "49cb84006862afc837e8707d7bcd135b4051bbf6",
+        "tarball": "https://registry.npmjs.org/12quick_simple_calculator/-/12quick_simple_calculator-1.0.1.tgz",
+        "fileCount": 4,
+        "unpackedSize": 15064,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIHWH2NmvLeLGTBC0XmQV77ecToTyoHVHPXe5kacBDSUKAiEA/yBFEMEZhF5GR0UJLE7SrjbYSzAJz4XIOdmSjmE76lE="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "kumarmathan11220",
+        "email": "mathankumar55530@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "kumarmathan11220",
+            "email": "mathankumar55530@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/12quick_simple_calculator_1.0.1_1711520062219_0.2743681302101344"
+    },
+    "_hasShrinkwrap": false
+}

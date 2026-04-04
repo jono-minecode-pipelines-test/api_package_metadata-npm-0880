@@ -1,0 +1,110 @@
+{
+    "name": "11ty-nunjucks-md",
+    "version": "1.0.0",
+    "description": "Estos son los archivos de inicio utilizados por [Manuel Ruiz](https://digitalstrategy.es) para crear un blog personal utilizando JAMStack para el desaf\u00edo [DevProjects](https://www.codementor.io/projects/web/create-a-fast-and-secure-blog-using-jamstack-c93",
+    "main": "index.js",
+    "scripts": {
+        "watch:eleventy": "eleventy --serve --incremental",
+        "watch:sass": "sass  --no-source-map --watch src/assets/sass:src/assets/css",
+        "build:eleventy": "eleventy",
+        "build:sass": "sass  --no-source-map --style=expanded src//assets/sass:src//assets/css",
+        "start": "npm-run-all build:sass --parallel watch:*",
+        "build": "npm-run-all build:*",
+        "debug": "DEBUG=* npx eleventy",
+        "format": "npm run format:md && npm run prettier -- --write",
+        "format:md": "prettier --write 'src/**/*.md'",
+        "prettier": "prettier 'src/assets/sass/**/*.+(css|scss)'",
+        "component": "npm run generate-component",
+        "generate-component": "node src/assets/js/newComponent.js",
+        "tokencomponent": "npm run generate-token-component",
+        "generate-token-component": "node src/assets/js/newTokenComponent.js",
+        "template": "npm run generate-template",
+        "generate-template": "node src/assets/js/newTemplate.js",
+        "tokentemplate": "npm run generate-token-template",
+        "generate-token-template": "node src/assets/js/newTokenTemplate.js",
+        "parrilla": "npm run generate-template",
+        "generate-parrilla": "node src/assets/js/newParrilla.js"
+    },
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/Allchorne3/11ty-nunjucks.git"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "bugs": {
+        "url": "https://github.com/Allchorne3/11ty-nunjucks/issues"
+    },
+    "homepage": "https://github.com/Allchorne3/11ty-nunjucks#readme",
+    "devDependencies": {
+        "@11ty/eleventy": "^2.0.1",
+        "@11ty/eleventy-img": "^3.1.0",
+        "@11ty/eleventy-navigation": "^0.3.5",
+        "@11ty/eleventy-plugin-webc": "^0.11.1",
+        "@fullhuman/postcss-purgecss": "^5.0.0",
+        "eleventy-plugin-toc": "^1.1.5"
+    },
+    "dependencies": {
+        "holygrail2": "^1.0.86",
+        "aos": "^2.3.4",
+        "eleventy-plugin-embed-everything": "^1.16.0",
+        "fs": "^0.0.1-security",
+        "markdown-it": "^13.0.1",
+        "markdown-it-anchor": "^8.6.6",
+        "markdown-it-highlightjs": "^4.0.1",
+        "npm-run-all": "^4.1.5",
+        "nunjucks": "^3.2.4",
+        "prettier": "^2.8.4",
+        "rellax": "^1.12.1",
+        "sass": "^1.62.0"
+    },
+    "prettier": {
+        "overrides": [
+            {
+                "files": "**/*.md",
+                "options": {
+                    "parser": "markdown"
+                }
+            },
+            {
+                "files": "**/*.njk",
+                "options": {
+                    "parser": "nunjucks"
+                }
+            }
+        ]
+    },
+    "gitHead": "b4b73c173fbc649e377accc6c0c2fda0286067db",
+    "_id": "11ty-nunjucks-md@1.0.0",
+    "_nodeVersion": "18.12.1",
+    "_npmVersion": "8.19.2",
+    "dist": {
+        "integrity": "sha512-3klbHMrMyq9xHq3/mW11UkUs9TKjbbXkeD/HIVCQW7BN5+ppSgdkzlJ9i5156uJSdU4nFHsrdspkdUGA4BieOA==",
+        "shasum": "9d777e07e9fafce52a050cc10d2ade99ce570585",
+        "tarball": "https://registry.npmjs.org/11ty-nunjucks-md/-/11ty-nunjucks-md-1.0.0.tgz",
+        "fileCount": 542,
+        "unpackedSize": 7732842,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEQCIFlyLsrpyRpgGWENiLGFzm0NbKb4o9FCT80LEp58oA+pAiBuH1yl6wx4kmVfS+RIB41Xrpl86YdClDNGl/WH3ZFxBA=="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "holygrail",
+        "email": "manuelruizredondo@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "holygrail",
+            "email": "manuelruizredondo@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/11ty-nunjucks-md_1.0.0_1708018671746_0.13905610818009784"
+    },
+    "_hasShrinkwrap": false
+}

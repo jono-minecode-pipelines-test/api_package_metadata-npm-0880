@@ -1,0 +1,45 @@
+{
+    "name": "1507h",
+    "version": "1.0.0",
+    "main": "index.js",
+    "dependencies": {
+        "work": "^1.0.0"
+    },
+    "devDependencies": {},
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": "",
+    "license": "ISC",
+    "description": "",
+    "_id": "1507h@1.0.0",
+    "_shasum": "794d2943c9392f895b8ff0054df3a438c8ca8f3b",
+    "_from": ".",
+    "_npmVersion": "3.10.8",
+    "_nodeVersion": "6.9.1",
+    "_npmUser": {
+        "name": "jiyirong96",
+        "email": "1124283827@qq.com"
+    },
+    "dist": {
+        "shasum": "794d2943c9392f895b8ff0054df3a438c8ca8f3b",
+        "tarball": "https://registry.npmjs.org/1507h/-/1507h-1.0.0.tgz",
+        "integrity": "sha512-U4hkqUrZSujMWMrqmY2gLLl4MRDioguuHExlCoLVwJKiw/LgxzVDzNII5AQ60zfG+XY2rIahLe5nn+/YtnteZA==",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIQCJptXXYEjPgYwknd6UwFwTiIbGjtpATHsmVTWNoB+wFwIgQEd4cXIX4U5rASvTlgh2pj4yiEGy6SbGcgUVgmSYgLA="
+            }
+        ]
+    },
+    "maintainers": [
+        {
+            "name": "jiyirong96",
+            "email": "1124283827@qq.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/1507h-1.0.0.tgz_1499652425978_0.5564748363103718"
+    }
+}

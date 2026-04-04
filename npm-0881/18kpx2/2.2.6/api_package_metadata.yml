@@ -1,0 +1,45 @@
+{
+    "name": "18kpx2",
+    "version": "2.2.6",
+    "description": "18kpx2",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": {
+        "name": "donaldrodriguez33jr"
+    },
+    "license": "ISC",
+    "_id": "18kpx2@2.2.6",
+    "_nodeVersion": "16.14.0",
+    "_npmVersion": "8.5.2",
+    "dist": {
+        "integrity": "sha512-/aATbqhmAToD2T0ykNYSOlxy1FB79+e6Ze5eB4lla5Cr5kfGX0gesgNwZClEG1LnnqdLEoSA3jIMpXVFLj/aRQ==",
+        "shasum": "f9b61d9f5b75c4f4e905eac2567086ff8cac29c0",
+        "tarball": "https://registry.npmjs.org/18kpx2/-/18kpx2-2.2.6.tgz",
+        "fileCount": 2,
+        "unpackedSize": 981,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEQCIQDiB+RNL1/6jk9BY18rI5sjXm6q0N0S/RuG9Qq0Fppv7gIfUvCLavn6R75zSSaqotXnrRQOPE65FPSQTqyN7i/ONg=="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "donaldrodriguez33jr",
+        "email": "donaldrodriguez33jr@cultureleb.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "donaldrodriguez33jr",
+            "email": "donaldrodriguez33jr@cultureleb.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/18kpx2_2.2.6_1683458292791_0.3139408134221493"
+    },
+    "_hasShrinkwrap": false
+}
