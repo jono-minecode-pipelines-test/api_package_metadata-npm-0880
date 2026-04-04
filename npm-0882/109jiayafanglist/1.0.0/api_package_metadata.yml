@@ -1,0 +1,114 @@
+{
+    "name": "109jiayafanglist",
+    "version": "1.0.0",
+    "description": "A Vue.js project",
+    "author": {
+        "name": "jyfgithub",
+        "email": "13243168951@163.com"
+    },
+    "private": false,
+    "scripts": {
+        "dev": "webpack-dev-server --inline --progress --config build/webpack.dev.conf.js",
+        "start": "npm run dev",
+        "lint": "eslint --ext .js,.vue src",
+        "build": "node build/build.js"
+    },
+    "dependencies": {
+        "node-sass": "^4.14.1",
+        "sass-loader": "^7.3.1",
+        "vue": "^2.5.2",
+        "vue-infinite-scroll": "^2.0.2",
+        "vue-router": "^3.0.1"
+    },
+    "devDependencies": {
+        "autoprefixer": "^7.1.2",
+        "babel-core": "^6.22.1",
+        "babel-eslint": "^8.2.1",
+        "babel-helper-vue-jsx-merge-props": "^2.0.3",
+        "babel-loader": "^7.1.1",
+        "babel-plugin-syntax-jsx": "^6.18.0",
+        "babel-plugin-transform-runtime": "^6.22.0",
+        "babel-plugin-transform-vue-jsx": "^3.5.0",
+        "babel-preset-env": "^1.3.2",
+        "babel-preset-stage-2": "^6.22.0",
+        "chalk": "^2.0.1",
+        "copy-webpack-plugin": "^4.0.1",
+        "css-loader": "^0.28.0",
+        "eslint": "^4.15.0",
+        "eslint-config-standard": "^10.2.1",
+        "eslint-friendly-formatter": "^3.0.0",
+        "eslint-loader": "^1.7.1",
+        "eslint-plugin-import": "^2.7.0",
+        "eslint-plugin-node": "^5.2.0",
+        "eslint-plugin-promise": "^3.4.0",
+        "eslint-plugin-standard": "^3.0.1",
+        "eslint-plugin-vue": "^4.0.0",
+        "extract-text-webpack-plugin": "^3.0.0",
+        "file-loader": "^1.1.4",
+        "friendly-errors-webpack-plugin": "^1.6.1",
+        "html-webpack-plugin": "^2.30.1",
+        "node-notifier": "^5.1.2",
+        "optimize-css-assets-webpack-plugin": "^3.2.0",
+        "ora": "^1.2.0",
+        "portfinder": "^1.0.13",
+        "postcss-import": "^11.0.0",
+        "postcss-loader": "^2.0.8",
+        "postcss-url": "^7.2.1",
+        "rimraf": "^2.6.0",
+        "semver": "^5.3.0",
+        "shelljs": "^0.7.6",
+        "uglifyjs-webpack-plugin": "^1.1.1",
+        "url-loader": "^0.5.8",
+        "vue-loader": "^13.3.0",
+        "vue-style-loader": "^3.0.1",
+        "vue-template-compiler": "^2.5.2",
+        "webpack": "^3.6.0",
+        "webpack-bundle-analyzer": "^2.9.0",
+        "webpack-dev-server": "^2.9.1",
+        "webpack-merge": "^4.1.0"
+    },
+    "engines": {
+        "node": ">= 6.0.0",
+        "npm": ">= 3.0.0"
+    },
+    "browserslist": [
+        "> 1%",
+        "last 2 versions",
+        "not ie <= 8"
+    ],
+    "main": ".eslintrc.js",
+    "license": "ISC",
+    "_id": "109jiayafanglist@1.0.0",
+    "_nodeVersion": "10.16.1",
+    "_npmVersion": "6.14.5",
+    "dist": {
+        "integrity": "sha512-8tyax5tU8nC8yIXAIP/ohtu2Uhl54K+nVS/29T5t7UnrtHuTETVsKBzsOcEp2FOWAsvS+YfA0/H+iESiFUG2eg==",
+        "shasum": "a99522b5d7d67c5d161e593d7b180591dcd21b9f",
+        "tarball": "https://registry.npmjs.org/109jiayafanglist/-/109jiayafanglist-1.0.0.tgz",
+        "fileCount": 25,
+        "unpackedSize": 39299,
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.4\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJfIsUZCRA9TVsSAnZWagAABjMP/2bdydyF/NAn+VysPJ/S\nDdC1/3SBZk/lZ2Kg+FWp4tltxUy2BNQqpPSVPF4ESFoyYHszAa1pegcRNjO1\nU47K544Z+zlLXUQCFDSJU4rws+RA9ODsMbnLqralNlreQxWPGmbXdA0ep/1Z\nnzrdrtWx3CxbQN1ouSPsskwFhtLNiC/Fn5kfB1WFKCSmTFFfFIgAc8kX0owy\nIf0xfzs77x4IpWWQjZTUu91InuybXDdNg1WyBre8LVfAZhSnMcaWTJ9b9TnR\ngNQfQZO0ZtxLUC9Z7LWsjts2D0paHPCoI98sLusqF9jV6ZfeWc3d6FA8zR4y\nNOkqZP4ImDOIjvOY5tijQUtZsAl+mNzNqBKiGg9iVvB3CmiIpr7dzzbuXw03\nsOm/dl1ussZLWb2g+GQdBMa4KT15gP0fp1aAYISRr4DqcXJmzTRAZD1JV5Nb\n72KHWiHzrylh7frNiXEmiylMzC22pWjPPuGEqNZxNIh0D8ANoigqu+oeSDzH\n4mSbyvOI9OTUSDa2wUahp82gLFxgHz4qkqdgMMIeJ+vLUpmK9tRx7poGZgzX\n76UOTVQJCg6LsVjsqoay/AQb/DGpMgFLfpnHL7d+fmUSXkdPJxyUuG5D+x1X\nc1ZDihGVYYmZflIlknStXdlfgD09HRhLsS1bEX30+UtL8Hc+ctdCNQuZn0rH\nsjq0\r\n=Wexe\r\n-----END PGP SIGNATURE-----\r\n",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEQCIA/hFLOnBbLalCu3aUt6IsIMMBzKsNIj95YNeHCQyx+RAiB3EuHi8cckDMifPFErwKKTPjTPF56E94PxelgYSXgbGw=="
+            }
+        ]
+    },
+    "maintainers": [
+        {
+            "name": "jiayafang",
+            "email": "13243168951@163.com"
+        }
+    ],
+    "_npmUser": {
+        "name": "jiayafang",
+        "email": "13243168951@163.com"
+    },
+    "directories": {},
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/109jiayafanglist_1.0.0_1596114200768_0.33966236649299764"
+    },
+    "_hasShrinkwrap": false
+}
