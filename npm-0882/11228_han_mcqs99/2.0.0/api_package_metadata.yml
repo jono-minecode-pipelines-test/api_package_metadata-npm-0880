@@ -1,0 +1,49 @@
+{
+    "name": "11228_han_mcqs99",
+    "version": "2.0.0",
+    "main": "index.js",
+    "type": "module",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": "",
+    "license": "ISC",
+    "dependencies": {
+        "inquirer": "^9.2.17"
+    },
+    "devDependencies": {
+        "@types/inquirer": "^9.0.7"
+    },
+    "_id": "11228_han_mcqs99@2.0.0",
+    "_nodeVersion": "20.11.0",
+    "_npmVersion": "10.2.4",
+    "dist": {
+        "integrity": "sha512-xA8y/LAujGzbVXc0P2M70+J3/QUuDLqOBO2rtadFpVAWYyM7V54+H10QL+z8dx/So5VmSfNGJ2VvzQa9NIxCfQ==",
+        "shasum": "c52907f8d780ce49358ab519a757285d30084239",
+        "tarball": "https://registry.npmjs.org/11228_han_mcqs99/-/11228_han_mcqs99-2.0.0.tgz",
+        "fileCount": 4,
+        "unpackedSize": 19320,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIQDbVIgDc0Acf7gziHlqjPmqeTtP2R40n9jz1yZ9J76OHgIgfsQj16NvCi0ZA2bvI1B2f8r/Ui5o/a8uWjkt6sBwfk4="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "haniarizwan227",
+        "email": "rsyedmohammed@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "haniarizwan227",
+            "email": "rsyedmohammed@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/11228_han_mcqs99_2.0.0_1711964842158_0.3719271487345348"
+    },
+    "_hasShrinkwrap": false
+}

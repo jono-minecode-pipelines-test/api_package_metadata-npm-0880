@@ -1,0 +1,54 @@
+{
+    "name": "11.1rikao",
+    "version": "1.0.0",
+    "description": "",
+    "main": "index.js",
+    "dependencies": {
+        "koa": "^2.13.1",
+        "koa-bodyparser": "^4.3.0",
+        "koa-router": "^10.0.0"
+    },
+    "devDependencies": {},
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "bin": {
+        "\u5b8b\u78ca_showCon": "index.js"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "_id": "11.1rikao@1.0.0",
+    "_nodeVersion": "14.10.1",
+    "_npmVersion": "6.14.8",
+    "dist": {
+        "integrity": "sha512-indm4uxQXcWIZQL4PA1OoZqJiuo5K7gE719Og/+AJii1hQwgFhTLN9iugDXCDe/z/gp04DaDC0Fnsi9X1MxwhQ==",
+        "shasum": "34421e17c660ac53b2c4f5b63f5445642a699321",
+        "tarball": "https://registry.npmjs.org/11.1rikao/-/11.1rikao-1.0.0.tgz",
+        "fileCount": 4,
+        "unpackedSize": 1524,
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.13\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJf+6cSCRA9TVsSAnZWagAA1e8P/37BRCN4ajtMK+v/dw2W\nbchyk/ny9GM1n5ErJ0NEtJUNjB7B/ya9LNwdCzsa+h0RNZomG80cvFM1vowB\nctSZ7ryVhhpK0oLhiU4FSL0f3FwMP6r5nMOaFzjE+EMet5I59y+2xre6yEOH\nTt29H7gyod6554YMI72RkT9mXchYorBUSM4Eflqrxzo1dKxqPO2aXP26ffDS\nxOw5NgDTI1QP0TqaS6FX8czxWv/K9s0cvzE9t/e2npoZCPus/PmSu3Sx/q0j\nTKApBE+AFVFO2xJv1O5roYORsa9U8W2TumbC47CifW0eeQ8af+4qlaIJyDY3\nRwdLVOgNB2Vg9QHftN6ilBBz0ni9M4SVnax+orF+XgGDVnF5IjAynTfnls1l\n4FROz3X5ZxN4mombSeXJ3oaofct8U+lfj7KM7Pt7ffNZKQ7OXcToBgcQ0kLs\nQKWLPPN4bFKupdod3PO/NHn+OqkOmFkbog7kLecLjqlbEdZ0F3WPPj8Yxk5U\n699dvl4BGaz9fOyOOs01JxTg9y7FNcau44BJFpkqvcJG2z7W2DuXCObdhuBb\nz2f2d6aLV9Hdr1kY40wmZrkVe0U7IfooORvYdPCD7+17TgZYDDrZ7+MZGzQe\nsRSTRP4eRh3wyzpIUPimfr95Tu+PDS5l6lrdV8Jz0mFI1Fes+EQkvdzi/K12\nmvMf\r\n=zEZa\r\n-----END PGP SIGNATURE-----\r\n",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEQCIADpGmd+LM1nJ7X8FBsP6/sfA5bH2vjWFw63DBQGgmkoAiABY9q0MBeBX235uKByg+1Mx5/JbFqgY74P2vnlW8dz7g=="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "songlei1998",
+        "email": "949423000@qq.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "songlei1998",
+            "email": "949423000@qq.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/11.1rikao_1.0.0_1610327825504_0.18602681080834493"
+    },
+    "_hasShrinkwrap": false
+}

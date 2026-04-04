@@ -1,0 +1,55 @@
+{
+    "name": "114atmapp",
+    "version": "1.0.2",
+    "description": "\"# atm-machine\"",
+    "main": "index.js",
+    "type": "module",
+    "bin": {
+        "114atmapp": "index.js"
+    },
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "dependencies": {
+        "inquirer": "^9.2.16"
+    },
+    "devDependencies": {
+        "@types/inquirer": "^9.0.7"
+    },
+    "_id": "114atmapp@1.0.2",
+    "gitHead": "2e3a6de41f5dae5615b34f3161285435ecec1b13",
+    "_nodeVersion": "20.11.1",
+    "_npmVersion": "10.2.4",
+    "dist": {
+        "integrity": "sha512-pfS2x+dTSxINSIuqF/cRaMyoCTS2Oi3BWknj+e8g+ZClFtJy/nni5+FTS3cGJY0m0p6StHLf1XLdT7mNBIlevg==",
+        "shasum": "b8e95ab739c8f48f8b21fec66834158b2f2e62bf",
+        "tarball": "https://registry.npmjs.org/114atmapp/-/114atmapp-1.0.2.tgz",
+        "fileCount": 5,
+        "unpackedSize": 15618,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIA81LfeuHsfhEuz0Di4gMgNVAIeE5iDqXVz3HTftZRFzAiEAgBsKKNn3xVV/7rytzU4f/TTKcOlaThiEz4mpBS6hyNY="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "m-ismail",
+        "email": "musafirbaltistani786@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "m-ismail",
+            "email": "musafirbaltistani786@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/114atmapp_1.0.2_1711622295128_0.15774280362636106"
+    },
+    "_hasShrinkwrap": false
+}
