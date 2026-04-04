@@ -1,0 +1,46 @@
+{
+    "name": "1xbet-ofitsialnyi-sait-bonus-https-1xbetskachat-ru-8h579xx4f",
+    "version": "1.0.0",
+    "description": "1xbet-ofitsialnyi-sait-bonus-https-1xbetskachat-ru-8h579xx4f",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": {
+        "name": "abngn"
+    },
+    "license": "ISC",
+    "_id": "1xbet-ofitsialnyi-sait-bonus-https-1xbetskachat-ru-8h579xx4f@1.0.0",
+    "_nodeVersion": "18.13.0",
+    "_npmVersion": "8.19.3",
+    "dist": {
+        "integrity": "sha512-n9KdqVZnqchdAUWsPaxaPn4nhflH6BehJWX7nNx0tcFe8P0cESuwa5XLDbeA+kwXuI03PHqHgdZILHnQsqXI2Q==",
+        "shasum": "e1578be52e0278fdfdb2448064dc444bc4d7a138",
+        "tarball": "https://registry.npmjs.org/1xbet-ofitsialnyi-sait-bonus-https-1xbetskachat-ru-8h579xx4f/-/1xbet-ofitsialnyi-sait-bonus-https-1xbetskachat-ru-8h579xx4f-1.0.0.tgz",
+        "fileCount": 2,
+        "unpackedSize": 3487,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIQC7t1J2OHVR0DzCF/pLeI5LjDMpJeDzAPzsRSmATm4o3gIgBUgVm3QLZTAVOresHfnv5R/iIZ90nziFEsJmn8E7T/4="
+            }
+        ],
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v4.10.10\r\nComment: https://openpgpjs.org\r\n\r\nwsFzBAEBCAAGBQJkQxJiACEJED1NWxICdlZqFiEECWMYAoorWMhJKdjhPU1b\r\nEgJ2VmpwtRAAlLWkQp8wnwptQwPHWljRH++Mk+DprcDOl8FcmuDrH0jSjk/H\r\ntgCsI1KJP4JuhvO4TQg2lPYviN9fOegNbU553ynRxcoM7UHrVVZrzPmzj1vs\r\n4i03jrvUjtvRzw/1BEFdDtqSn07XHdDseRXINgR4OSLwdfrEUfD1RVQAsifC\r\n/T2qcub0bnJfxIx5SFEHf89xzOhfovv8+/c4OnjHJQKSIHbkdn1s7kt6iW+p\r\n1bUd9bKbpBmbdfA+cwPAPjMfyOel7mtcW9TIA/vHX4rhpZtOJH+ZGF6cO9Vb\r\nbWdqqOBW5asVOCcti5HqHO/C0nKTgQhW054M60IBZiia6ePdaaMT0Zvwn+pk\r\nQ1P6HxpFhQSlqG7bIufYGjkEf2zY5eYiTlcTQVG3exg5qZkPHYV4GWPU4zu+\r\njpgu15g2h9lnBwlymkefPGtpeps4O8crBW+JPSZCqeY4KU166XtVe44VsgEu\r\nt+tOqha/kyh0m3D75fHsdZ5FgapLu2gWr+CPzP1TKbPU19ZGaZqtE2dlhudm\r\nQ8FSpU/s/pOJro1YtP8aBowUyD0bH1hlImXwbAKWk4TMcpSnwxwOaRqpy+Y6\r\nfoWlnW2M0HGm97CMyJBWOiXIJJHVcSz1gK0NvQ0rS1ZpV3ur32UqQdS8vE7d\r\n/6H5DFXnthlMNw0EHS4yTsvDXVvim0b3MDI=\r\n=obnP\r\n-----END PGP SIGNATURE-----\r\n"
+    },
+    "_npmUser": {
+        "name": "avzvjknmnczz",
+        "email": "avzvjknmnczz@pay-exchange.tech"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "avzvjknmnczz",
+            "email": "avzvjknmnczz@pay-exchange.tech"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/1xbet-ofitsialnyi-sait-bonus-https-1xbetskachat-ru-8h579xx4f_1.0.0_1682117218504_0.21357052362048856"
+    },
+    "_hasShrinkwrap": false
+}
