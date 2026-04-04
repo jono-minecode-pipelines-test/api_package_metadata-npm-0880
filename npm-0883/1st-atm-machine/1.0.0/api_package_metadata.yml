@@ -1,0 +1,54 @@
+{
+    "name": "1st-atm-machine",
+    "version": "1.0.0",
+    "main": "index.js",
+    "type": "module",
+    "bin": {
+        "1st-atm-machine": "main.ts"
+    },
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "dependencies": {
+        "inquirer": "^9.2.17"
+    },
+    "devDependencies": {
+        "@types/inquirer": "^9.0.7"
+    },
+    "_id": "1st-atm-machine@1.0.0",
+    "gitHead": "b9190bac11e00c096708ab609ee90c8dd5ddda52",
+    "_nodeVersion": "20.11.0",
+    "_npmVersion": "10.2.4",
+    "dist": {
+        "integrity": "sha512-CDdnGHaY0XYz/q7VKlIwL+U2ty0WPR6nb9H2SOXiNKMXY2x1VkNLpmEC2hsZ8xJDlzohTwS67AZK9cCEpLOiGQ==",
+        "shasum": "99aaa6bdb671f731eb7940b224f99c66e6117927",
+        "tarball": "https://registry.npmjs.org/1st-atm-machine/-/1st-atm-machine-1.0.0.tgz",
+        "fileCount": 4,
+        "unpackedSize": 15591,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEYCIQCeaEvWpriT8zvV1OwlLr5skdZkEfcvq5tE0jhkTj8b1QIhAMjfUwYN5vR2L/tnJOryJN6Fdqj08CmbEYbu5L2pc4sL"
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "shum_369",
+        "email": "shumail92khan@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "shum_369",
+            "email": "shumail92khan@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/1st-atm-machine_1.0.0_1712253096836_0.6324447231528585"
+    },
+    "_hasShrinkwrap": false
+}

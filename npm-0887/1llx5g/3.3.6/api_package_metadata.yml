@@ -1,0 +1,45 @@
+{
+    "name": "1llx5g",
+    "version": "3.3.6",
+    "description": "1llx5g",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": {
+        "name": "markgreen85wo"
+    },
+    "license": "ISC",
+    "_id": "1llx5g@3.3.6",
+    "_nodeVersion": "16.14.0",
+    "_npmVersion": "8.5.2",
+    "dist": {
+        "integrity": "sha512-h9vk8cT8GhNVVD2e8fBLWBARxSTwFppaIl7CrJQlvYiBVPc1k/7LYvSbkSn81JCVHBXx7z8YPWI6LFiIo4TECQ==",
+        "shasum": "6f69d2a2f95e8cd023e47add69cff44bfc866c0e",
+        "tarball": "https://registry.npmjs.org/1llx5g/-/1llx5g-3.3.6.tgz",
+        "fileCount": 2,
+        "unpackedSize": 866,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIQDVy403aVNDmdr2pIywLCVKpW3WyRW7xUEggdjWZtNZSwIgUcwOy/Y4kLhJpRNbdloGsnPXLthxVRllyyeijjAnRWQ="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "markgreen85wo",
+        "email": "markgreen85wo@cultureleb.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "markgreen85wo",
+            "email": "markgreen85wo@cultureleb.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/1llx5g_3.3.6_1683365178807_0.062425328046152195"
+    },
+    "_hasShrinkwrap": false
+}

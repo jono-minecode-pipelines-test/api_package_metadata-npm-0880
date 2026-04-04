@@ -1,0 +1,75 @@
+{
+    "name": "1secmail",
+    "version": "1.0.0",
+    "description": "This is a Javascript client library for generating emails and getting email box messages based on using [1secmail](https://www.1secmail.com/api/) API.\r ### Installation\r use npm:",
+    "main": "index.js",
+    "dependencies": {
+        "domelementtype": "^2.2.0",
+        "debug": "^3.2.7",
+        "dom-serializer": "^1.3.2",
+        "domhandler": "^4.3.0",
+        "entities": "^3.0.1",
+        "domutils": "^2.8.0",
+        "htmlparser2": "^7.2.0",
+        "iconv-lite": "^0.4.24",
+        "needle": "^3.0.0",
+        "ms": "^2.1.3",
+        "safer-buffer": "^2.1.2",
+        "sax": "^1.2.4"
+    },
+    "devDependencies": {},
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/neodouglas/Neo1Secmail.git"
+    },
+    "keywords": [
+        "1secmail",
+        "secmail",
+        "amino"
+    ],
+    "author": {
+        "name": "NeoDouglas"
+    },
+    "license": "ISC",
+    "bugs": {
+        "url": "https://github.com/neodouglas/Neo1Secmail/issues"
+    },
+    "homepage": "https://github.com/neodouglas/Neo1Secmail#readme",
+    "gitHead": "292d8c95ea564b0c4b73735393045761377bccdf",
+    "_id": "1secmail@1.0.0",
+    "_nodeVersion": "16.13.0",
+    "_npmVersion": "8.1.0",
+    "dist": {
+        "integrity": "sha512-JJ+teEHboWaSlqr2JWoBcaFH2A8qID4k6ewirprfFJcK4Y6dtHHpf/6zvudeZvtiEidB1p//iyFIpnz+JBI/Dw==",
+        "shasum": "c64bae5083d665c8bbe29ba7da9bff3343f375e1",
+        "tarball": "https://registry.npmjs.org/1secmail/-/1secmail-1.0.0.tgz",
+        "fileCount": 3,
+        "unpackedSize": 3256,
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.13\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJhq8vSCRA9TVsSAnZWagAAswcP/imL8PW4Rz8hu6/Mtj9T\nRDOcWVb0Q5mk16c24UrRYGsXEkU7A9+dtlRMiweXAEYLHMFohVllDPws0tsK\nR0Xc9BHf+riYDCX3y6ROg9wuxuLvAeHBjJvSX5LV0Q29mzVFhbfC3fpztj9x\nxz2/IdspdOXLqIlKGlZKnD/62LkqHel+X7iShEB/Qkgauyn9kKINCDOU2h2d\n0hPCM/obWxydabLZmgYCCRjUigB1pYZaTEPl+Fn84Qdo/3kk3s1sLk6PEEwk\nEzV9TJNpBQPRRnro7bW13IONeh7xU/CgnKOyih/f4ySUk6GpM0LRe43gdAiF\nmu4Ygih+VXnFX0Ab13LHcFrp20Qdr2GxY3hSr/P8DJ1H18nVNK63FoDDSo7U\n+0ISUVUrmXfb77nnuQFht40KGaqZJJCTH8B5D5w0ia1mU3vEtOMRtvK7MkbP\nL7xLrzzMkpHKeivrrh2m8Z5FawYHc7h0XWBpqm1//Ulcbxq540PQvhvQ6d3d\nxdMF+AOG3jAw38AgvzOMlIyR7sNfO9w2MTJ+JNNoy4tJLxtcfg+d2NoQ2yt1\nHOEaBNiwjnwpWSprAswIq0w7wyGVXXmIZkFi5tx4MqyfQaDhcZdDw/yZDnmE\niDb21BXJC59lbmUdd0mz19CuAT1qVlzdErUNKOuA5xaamP4hUbUJ7crgxafj\n6dfT\r\n=Q2So\r\n-----END PGP SIGNATURE-----\r\n",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIQDNpV3cG2Auvn1j/A/lYBMXgCK92ffNFVtYPWkU4skhlwIgTTpyBQwjF2iA+nu7iykCtoC17VNPSw2P+fL80CT8Pmc="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "neodouglas",
+        "email": "douglasproducoes0@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "neodouglas",
+            "email": "douglasproducoes0@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/1secmail_1.0.0_1638648786732_0.6844152270031523"
+    },
+    "_hasShrinkwrap": false
+}

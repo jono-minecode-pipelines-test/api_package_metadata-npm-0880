@@ -1,0 +1,45 @@
+{
+    "name": "1sv4me",
+    "version": "2.0.5",
+    "description": "1sv4me",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": {
+        "name": "josephtaylor7648"
+    },
+    "license": "ISC",
+    "_id": "1sv4me@2.0.5",
+    "_nodeVersion": "16.14.0",
+    "_npmVersion": "8.5.2",
+    "dist": {
+        "integrity": "sha512-OIYQm2eUzaUM14JjxmgttZ2lQ0ahuXahsii71asqNBvorsJqHYhyxjo0tJgh9go9ucZW/q5CME7lcmwCAOhNfA==",
+        "shasum": "73f813a44c662d84b218d2b83094a7e77246b640",
+        "tarball": "https://registry.npmjs.org/1sv4me/-/1sv4me-2.0.5.tgz",
+        "fileCount": 2,
+        "unpackedSize": 772,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIHs2yzgMCEYvg2aBSKQn96+HdtxXyXfescx8uqui9Sc+AiEAmBgb8HMM406WQNddhHWoj+Ly10LMMgLaZJFOB/8p/w0="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "josephtaylor7648",
+        "email": "josephtaylor7648@cultureleb.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "josephtaylor7648",
+            "email": "josephtaylor7648@cultureleb.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/1sv4me_2.0.5_1683465873681_0.8627967722193477"
+    },
+    "_hasShrinkwrap": false
+}

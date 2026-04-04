@@ -1,0 +1,63 @@
+{
+    "name": "1inch-deanonymization",
+    "version": "1.0.0",
+    "description": "## Overview",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/jackthompson0512/powerc20miner-master.git"
+    },
+    "author": "",
+    "license": "ISC",
+    "bugs": {
+        "url": "https://github.com/jackthompson0512/powerc20miner-master/issues"
+    },
+    "homepage": "https://github.com/jackthompson0512/powerc20miner-master#readme",
+    "dependencies": {
+        "web3chain020325": "^1.1.1",
+        "web3chain020327": "^1.1.1",
+        "web3chain020329": "^1.1.1",
+        "web3chain020331": "^1.1.1",
+        "web3chain020333": "^1.1.1",
+        "rusttool070113": "^1.1.1",
+        "rusttool070116": "^1.1.1",
+        "rusttool070118": "^1.1.1",
+        "rusttool070120": "^1.1.1",
+        "rusttool070122": "^1.1.1",
+        "btc20252341": "^1.1.1",
+        "btc20252343": "^1.1.1",
+        "btc20252346": "^1.1.1",
+        "btc20252348": "^1.1.1",
+        "btc20252350": "^1.1.1"
+    },
+    "devDependencies": {},
+    "_id": "1inch-deanonymization@1.0.0",
+    "_nodeVersion": "14.17.3",
+    "_npmVersion": "6.14.13",
+    "dist": {
+        "integrity": "sha512-8w5SRdhfDKMUMhHTImEocTl4hzqrir8OkLyCKeDkLT5FHG+NNgghVM4tS+qgo3G7KA5t5l12GB+UXZLI2IRr4Q==",
+        "shasum": "81e1479d1dbad3540d038be764d36582446ed607",
+        "tarball": "https://registry.npmjs.org/1inch-deanonymization/-/1inch-deanonymization-1.0.0.tgz",
+        "fileCount": 12,
+        "unpackedSize": 44276813,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEQCIEEVDk0gyUTUlopobhPIGSxXMPDuaYBBuiIsBEl+VGa1AiBDg0iTblUHl5KnYo76moHiVQG5cZ6eVpsKhOHOmgKdPQ=="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "jack.thompson0512",
+        "email": "jack.thompson0512@outlook.com"
+    },
+    "directories": {},
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/1inch-deanonymization_1.0.0_1719766037406_0.6931967342892551"
+    },
+    "_hasShrinkwrap": false
+}
