@@ -1,0 +1,34 @@
+{
+    "name": "1-2-customization-basic-format",
+    "version": "0.0.1-security",
+    "description": "security holding package",
+    "repository": "npm/security-holder",
+    "_id": "1-2-customization-basic-format@0.0.1-security",
+    "_integrity": "sha512-QvOHpcSazTA9jQw0Zwts43mwdjoaq+S+XMqxSq1W0RekFxEa0ySQ0T8x9Cm8ws5hePFBlHc7J0Jrz3r+mkW4Kw==",
+    "_resolved": "/tmp/tmp-17-NmVzTF7b3tBq",
+    "_from": "file:/tmp/tmp-17-NmVzTF7b3tBq",
+    "dist": {
+        "tarball": "https://registry.npmjs.org/1-2-customization-basic-format/-/1-2-customization-basic-format-0.0.1-security.tgz",
+        "integrity": "sha512-QvOHpcSazTA9jQw0Zwts43mwdjoaq+S+XMqxSq1W0RekFxEa0ySQ0T8x9Cm8ws5hePFBlHc7J0Jrz3r+mkW4Kw==",
+        "shasum": "929f131053ae3d1956e126e591a22b89f7425007",
+        "fileCount": 2,
+        "unpackedSize": 466,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIQDoooTCO+lCSF9pjjioAhbUrbhu7rvDO9s3PryWt6halgIgBir48C1IGGth62zo6Tvr59aNZ8ivhOtKHGSKJx6cU58="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "npm",
+        "email": "npm@npmjs.com"
+    },
+    "directories": {},
+    "maintainers": [],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/1-2-customization-basic-format_0.0.1-security_1728542048018_0.43830115272247405"
+    },
+    "_hasShrinkwrap": false
+}

@@ -1,0 +1,43 @@
+{
+    "name": "08wxcbao",
+    "version": "1.0.0",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "_id": "08wxcbao@1.0.0",
+    "_nodeVersion": "22.15.0",
+    "_npmVersion": "10.9.2",
+    "dist": {
+        "integrity": "sha512-Z1IVVgmfE+5dIXiyMn6jgGOfWf1FL2ZLrt9dJ8LZ1Ci8j44LeQWkODBjcYuuux8aG5hqc9eurD7gPXTMN4JEqw==",
+        "shasum": "228bd400dfe20f3e1d46658259e63afa27d7bf84",
+        "tarball": "https://registry.npmjs.org/08wxcbao/-/08wxcbao-1.0.0.tgz",
+        "fileCount": 2,
+        "unpackedSize": 374,
+        "signatures": [
+            {
+                "keyid": "SHA256:DhQ8wR5APBvFHLF/+Tc+AYvPOdTpcIDqOhxsBHRwC7U",
+                "sig": "MEUCIQCoNTKA3A9KCuQUXsBPJkmx9TscfQ9QeofM2vxl8FAS+wIgUjRukUx/IpkIxW+ySIj1s0RhARNMCG02ggpOc096LSE="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "wuxingchi",
+        "email": "1318821408@qq.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "wuxingchi",
+            "email": "1318821408@qq.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages-npm-production",
+        "tmp": "tmp/08wxcbao_1.0.0_1747380108549_0.2213394690695507"
+    },
+    "_hasShrinkwrap": false
+}

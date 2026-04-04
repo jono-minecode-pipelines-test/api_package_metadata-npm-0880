@@ -1,0 +1,45 @@
+{
+    "name": "1-pub-sub-rabbit-mq-example",
+    "version": "1.0.5",
+    "author": {
+        "name": "hjd2048"
+    },
+    "license": "ISC",
+    "_id": "1-pub-sub-rabbit-mq-example@1.0.5",
+    "maintainers": [
+        {
+            "name": "hjd2048",
+            "email": "hjd2048@gmail.com"
+        }
+    ],
+    "dist": {
+        "shasum": "08f4fe5822e004dbba0ae19a417b7df7f822b386",
+        "tarball": "https://registry.npmjs.org/1-pub-sub-rabbit-mq-example/-/1-pub-sub-rabbit-mq-example-1.0.5.tgz",
+        "fileCount": 3,
+        "integrity": "sha512-1UyEqcqQhoHwIOzD1qQaqusDFCSNGFGRbElryKJRB5+FuiJWtuVH87dMiWNPR4Fb/RfyWcyHlnV+NL29dT7nGw==",
+        "signatures": [
+            {
+                "sig": "MEYCIQD4PG04qGePG5mTaFRL7W4W+7SrvCnX/NENGISO7g3pBgIhAL95U7P9t6x3AWmIncY66Jzm2IdYsJdU9GG8d4y70rxL",
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA"
+            }
+        ],
+        "unpackedSize": 3174
+    },
+    "main": "./index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "_npmUser": {
+        "name": "hjd2048",
+        "email": "hjd2048@gmail.com"
+    },
+    "_npmVersion": "10.2.4",
+    "description": "AHS3i3dmXilIS8iI7XoLS0FM",
+    "directories": {},
+    "_nodeVersion": "21.6.2",
+    "_hasShrinkwrap": false,
+    "_npmOperationalInternal": {
+        "tmp": "tmp/1-pub-sub-rabbit-mq-example_1.0.5_1709831397747_0.5416302169613882",
+        "host": "s3://npm-registry-packages"
+    }
+}

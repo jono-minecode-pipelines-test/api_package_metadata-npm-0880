@@ -1,0 +1,55 @@
+{
+    "name": "1-6-number-guessing-game",
+    "version": "1.0.1",
+    "author": {
+        "name": "Sana shakir"
+    },
+    "license": "ISC",
+    "_id": "1-6-number-guessing-game@1.0.1",
+    "maintainers": [
+        {
+            "name": "sanashakir",
+            "email": "sanashakir105@gmail.com"
+        }
+    ],
+    "bin": {
+        "1-6-number-guessing-game": "index.js"
+    },
+    "dist": {
+        "shasum": "5eddcb493a73fd04d8a866c4900428f7ab110e33",
+        "tarball": "https://registry.npmjs.org/1-6-number-guessing-game/-/1-6-number-guessing-game-1.0.1.tgz",
+        "fileCount": 5,
+        "integrity": "sha512-yqKWr+mqKLDKv9TROofeZk+5Q8JzENkqI3Qjdup8YxvoKAF1hYx8qoecsRai2AjDhcuw5uisLGOhbwpFmQhUSw==",
+        "signatures": [
+            {
+                "sig": "MEUCIDgDZpmpIZypYyQxPeg7Nms33fFolBtVob+of9ikLHdbAiEA4qAkTUobrrykuOY8eSl4HyIrbgJs8pBPyEiO5ooVQpM=",
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA"
+            }
+        ],
+        "unpackedSize": 14122
+    },
+    "main": "This is a cli based number guessing game ",
+    "type": "module",
+    "scripts": {
+        "test": "echo\"Error: no test specified\" && exit 1"
+    },
+    "_npmUser": {
+        "name": "sanashakir",
+        "email": "sanashakir105@gmail.com"
+    },
+    "_npmVersion": "10.2.4",
+    "directories": {},
+    "_nodeVersion": "20.11.1",
+    "dependencies": {
+        "1-6-number-guessing-game": "^1.0.0"
+    },
+    "_hasShrinkwrap": false,
+    "devDependencies": {
+        "@types/inquirer": "^9.0.7"
+    },
+    "_npmOperationalInternal": {
+        "tmp": "tmp/1-6-number-guessing-game_1.0.1_1715111115833_0.9490014329414731",
+        "host": "s3://npm-registry-packages"
+    },
+    "deprecated": "Package no longer supported. Contact Support at https://www.npmjs.com/support for more info."
+}

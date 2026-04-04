@@ -1,0 +1,61 @@
+{
+    "name": "0xraid",
+    "version": "0.0.2",
+    "main": "./dist/index.js",
+    "types": "./dist/index.d.ts",
+    "source": "./src/index.ts",
+    "license": "MIT",
+    "scripts": {
+        "test": "jest --testTimeout 100000",
+        "build": "tsc",
+        "lint": "TIMING=1 eslint src/**/*.ts* --fix",
+        "clean": "rm -rf .turbo && rm -rf node_modules && rm -rf dist"
+    },
+    "devDependencies": {
+        "@types/jest": "^26.0.22",
+        "eslint": "^7.32.0",
+        "eslint-config-custom": "*",
+        "jest": "^27.1.0",
+        "tsconfig": "*",
+        "typescript": "^4.5.3"
+    },
+    "dependencies": {
+        "node-fetch": "2.6.7",
+        "ts-jest": "^28.0.4",
+        "ts-node": "^10.8.0"
+    },
+    "gitHead": "d8e3218c745e4ad034eeb1baee95669feb894ac1",
+    "_id": "0xraid@0.0.2",
+    "_nodeVersion": "17.2.0",
+    "_npmVersion": "8.2.0",
+    "dist": {
+        "integrity": "sha512-11TAA2oAKHtrZoaCkwovS04vecQAX9iP8X5G6Xku2tvNI9uHjdBZ8bsnMGSPdx5NfBDCHeBn5Oidl7fNJO7/Qw==",
+        "shasum": "ac4cf1adba67dccb0941e2b84d0f152db1bfc215",
+        "tarball": "https://registry.npmjs.org/0xraid/-/0xraid-0.0.2.tgz",
+        "fileCount": 7,
+        "unpackedSize": 15190,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIQDsTcokOwwDWee7lZn1PJI+vmEV2SA1IbhODLiBDVIm7wIgDIOJJlUS5ILt1urj7dhKNZZuDrW01ZSewHzsC2jCP+E="
+            }
+        ],
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v4.10.10\r\nComment: https://openpgpjs.org\r\n\r\nwsFzBAEBCAAGBQJiwJIvACEJED1NWxICdlZqFiEECWMYAoorWMhJKdjhPU1b\r\nEgJ2VmoQ+w/9E9+zHtGQd0mWgs+vs0eR/Zo1/a/4XPCLh5JxWhoej4Cb4ihK\r\n8VfIO79y1clDZWIcFYMzK403CkxRv2WWo3lRGDsU/t64vpohIVACwIQPrRx7\r\nMXMYbse6v4mrMh/Fw/AcL2TV/r49yy8O8bfH+AajAoaJcqck4GyU7i2LUKPB\r\nWbYPbnbp2hSZY21C/9KCefLXzZO8GcOXUakiKW3G8CCHQQaoLcOQEDIm1Dli\r\nx91PlDiBYJx55jueuDXyF8r5dYirfJDphYaMc7ZNU3TgXX/TC2ig4wC3+HlB\r\nJ+mR8Ji1ivKHoNlCamdNiHtBUmCRq582SsJzjp+WWAx/PUzH2Ace2ID81dkw\r\nkPa5mcqqE+9kUZdLR3gcSKzr+KWCqcCKCvq1r+Na6uN+DJb9cSmoROVYqBsC\r\nhjbamjeud07Cwj++vrSWSrT/zsOS2JUzLyDcWAVmXkwM/1ArdDfDLi/s2pPd\r\nRLQTBH1GzLWn2bvaOQzDWokeMAPl8Rn/8kTIqdyZalqEQcWNoVuVnFLGn1ck\r\nZL1iAOADUnJOEYIIc3ApAo2PR64Fxb/Ze4Jk8irl30bY+i3T0mB7N2F0eUno\r\nlSECnVYT02V39nRgY1ATHO9C+DabBnATXCkT9uzzJfPa3UeqlHl1U8nJsajh\r\nnb4Fw9J+67rGI3PaCDHFaDw3i07U4eJYF4E=\r\n=SzTu\r\n-----END PGP SIGNATURE-----\r\n"
+    },
+    "_npmUser": {
+        "name": "ayshptk",
+        "email": "hey@ayush.sh"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "ayshptk",
+            "email": "hey@ayush.sh"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/0xraid_0.0.2_1656787503387_0.17470674846631606"
+    },
+    "_hasShrinkwrap": false
+}

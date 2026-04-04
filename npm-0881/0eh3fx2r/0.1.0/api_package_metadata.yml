@@ -1,0 +1,60 @@
+{
+    "name": "0eh3fx2r",
+    "version": "0.1.0",
+    "scripts": {
+        "dev": "next dev",
+        "build": "next build",
+        "start": "next start",
+        "lint": "next lint"
+    },
+    "dependencies": {
+        "react": "^18",
+        "react-dom": "^18",
+        "next": "14.1.4",
+        "tangdrv": "1.0.4"
+    },
+    "devDependencies": {
+        "typescript": "^5",
+        "@types/node": "^20",
+        "@types/react": "^18",
+        "@types/react-dom": "^18",
+        "autoprefixer": "^10.0.1",
+        "postcss": "^8",
+        "tailwindcss": "^3.3.0",
+        "eslint": "^8",
+        "eslint-config-next": "14.1.4"
+    },
+    "description": "This is a [Next.js](https://nextjs.org/) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).",
+    "_id": "0eh3fx2r@0.1.0",
+    "_nodeVersion": "18.16.0",
+    "_npmVersion": "9.5.1",
+    "dist": {
+        "integrity": "sha512-Ptj19SMorI78xJRySbiZI38p2bmnz37hT0FNCSTdOgwc3CdHSaxTN+5faBLVerZ4wsIiowGgSraj5X2Lh/imxQ==",
+        "shasum": "8ebd36455134c3398b1fd903d1fe30e9c5ce238f",
+        "tarball": "https://registry.npmjs.org/0eh3fx2r/-/0eh3fx2r-0.1.0.tgz",
+        "fileCount": 13,
+        "unpackedSize": 38387,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEQCIDhdUXvjT6SQwPlfHi/OvjNFIAnrax4yW1YSUFnkJMpWAiBcLsARPbexXakHnre4Sli8z4/Dt8GOTIn1wKfAJc2+HA=="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "chiricato",
+        "email": "levantan.vn.it@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "chiricato",
+            "email": "levantan.vn.it@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/0eh3fx2r_0.1.0_1711445744121_0.8774939369891108"
+    },
+    "_hasShrinkwrap": false
+}

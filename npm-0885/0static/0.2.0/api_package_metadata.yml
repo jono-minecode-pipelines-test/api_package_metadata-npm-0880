@@ -1,0 +1,54 @@
+{
+    "name": "0static",
+    "version": "0.2.0",
+    "description": "\u9759\u6001\u8d44\u6e90",
+    "main": "/",
+    "unpkg": "/",
+    "jsdelivr": "/",
+    "scripts": {
+        "start": "node ./config/tree.js",
+        "patch": "npm version patch -f",
+        "pub": "npm publish"
+    },
+    "keywords": [],
+    "author": {
+        "name": "ruihuag"
+    },
+    "license": "ISC",
+    "devDependencies": {
+        "0file-system": "workspace:^"
+    },
+    "_id": "0static@0.2.0",
+    "gitHead": "bc866bd4ff7b48a7af738fba8f755e48551975bc",
+    "_nodeVersion": "20.9.0",
+    "_npmVersion": "10.1.0",
+    "dist": {
+        "integrity": "sha512-EI9LjKdIlAWt4nbVrOpxJT1k141bgtZNHmCp3xbbxm8KMVFuggN50I+mGv4+bG4xZM+qGv8GLRrg4YPd4XWUeQ==",
+        "shasum": "6da506ed9d540e4a8b7e805d1ef870c0753a76f6",
+        "tarball": "https://registry.npmjs.org/0static/-/0static-0.2.0.tgz",
+        "fileCount": 452,
+        "unpackedSize": 63423327,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEYCIQC7F3Briq/OmQEwX36tiRkAk8vgom6tRPRB3NPFBthlgwIhAIA9A9DGBSg9Fwtq9r5fQhbvFabP+GYZyGXzzAMBiZto"
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "ruihuag",
+        "email": "3494242908@qq.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "ruihuag",
+            "email": "3494242908@qq.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/0static_0.2.0_1717406972160_0.15233115235332395"
+    },
+    "_hasShrinkwrap": false
+}

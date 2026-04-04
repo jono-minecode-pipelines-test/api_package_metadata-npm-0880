@@ -1,0 +1,50 @@
+{
+    "name": "0static",
+    "version": "0.0.3",
+    "keywords": [],
+    "author": {
+        "name": "ruihuag"
+    },
+    "license": "ISC",
+    "_id": "0static@0.0.3",
+    "maintainers": [
+        {
+            "name": "ruihuag",
+            "email": "3494242908@qq.com"
+        }
+    ],
+    "dist": {
+        "shasum": "1d1aa2ccaec00dcc94f18c82179664ce106dbcc6",
+        "tarball": "https://registry.npmjs.org/0static/-/0static-0.0.3.tgz",
+        "fileCount": 448,
+        "integrity": "sha512-V6PbhbSty1DXQEY96crjDmEsVhM+h9+2DGyIUDyb/+zayt3AWPAWsX/+2YlaY+UvJnPwWcvw9HbDeLa+wL+czQ==",
+        "signatures": [
+            {
+                "sig": "MEUCIQDYPZrk62uIGXb6472gmP47VxsVKIZ1mpkQy91CmZqX/wIgEhgD6/peHcuELF9Yq+TJ7dv+fc6UlkMmWVvz8UPYELo=",
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA"
+            }
+        ],
+        "unpackedSize": 58402736
+    },
+    "main": "/",
+    "unpkg": "/",
+    "gitHead": "256c31224a144986676ff14dea0a3ffd3d2b9007",
+    "scripts": {
+        "pub": "npm publish",
+        "patch": "npm version patch -f"
+    },
+    "_npmUser": {
+        "name": "ruihuag",
+        "email": "3494242908@qq.com"
+    },
+    "jsdelivr": "/",
+    "_npmVersion": "8.13.1",
+    "description": "\u9759\u6001\u8d44\u6e90",
+    "directories": {},
+    "_nodeVersion": "16.20.0",
+    "_hasShrinkwrap": false,
+    "_npmOperationalInternal": {
+        "tmp": "tmp/0static_0.0.3_1701142980230_0.6794859603043308",
+        "host": "s3://npm-registry-packages"
+    }
+}
