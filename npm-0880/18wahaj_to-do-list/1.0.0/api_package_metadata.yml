@@ -1,0 +1,55 @@
+{
+    "name": "18wahaj_to-do-list",
+    "version": "1.0.0",
+    "description": "to do list",
+    "main": "index.js",
+    "type": "module",
+    "bin": {
+        "18wahaj_to-do-list": "index.js"
+    },
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": {
+        "name": "wahaj ali"
+    },
+    "license": "MIT",
+    "dependencies": {
+        "inquirer": "^9.2.17"
+    },
+    "devDependencies": {
+        "@types/inquirer": "^9.0.7"
+    },
+    "_id": "18wahaj_to-do-list@1.0.0",
+    "_nodeVersion": "20.11.1",
+    "_npmVersion": "10.5.1",
+    "dist": {
+        "integrity": "sha512-oD6eeaf8na55jzubTDE8BoD+RuDrSL+gzZDwEsRwkNjqzpyWczQbADQj95HVxlvtD+F01j5D+hsmdPxXNremuA==",
+        "shasum": "381acfd185a47d1ce442d73dc7441f8bde96147c",
+        "tarball": "https://registry.npmjs.org/18wahaj_to-do-list/-/18wahaj_to-do-list-1.0.0.tgz",
+        "fileCount": 4,
+        "unpackedSize": 13903,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEYCIQCGCn1X9q0Bl6fXakIU6V4YEvzpD4CK+8lV8aPOuKy0JAIhAIzgcBAYLkinWQdfi6r5bDtVb9YcrH8b8Xn5GMSrpQ8c"
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "18_wahajali",
+        "email": "wahaj0574@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "18_wahajali",
+            "email": "wahaj0574@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/18wahaj_to-do-list_1.0.0_1715042594677_0.2361256083156249"
+    },
+    "_hasShrinkwrap": false
+}

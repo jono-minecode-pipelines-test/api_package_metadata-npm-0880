@@ -1,0 +1,69 @@
+{
+    "name": "1d",
+    "version": "0.1.0",
+    "description": "Make multi-dimensional arrays as flat as a pancake",
+    "homepage": "https://github.com/terkelg/1d",
+    "main": "src/index.js",
+    "license": "MIT",
+    "author": {
+        "name": "Terkel Gjervig",
+        "email": "terkel@terkel.com",
+        "url": "https://terkel.com"
+    },
+    "scripts": {
+        "test": "tape test/*.js | tap-spec"
+    },
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/terkelg/1d.git"
+    },
+    "files": [
+        "src"
+    ],
+    "keywords": [
+        "array",
+        "flatten",
+        "flat",
+        "reduce"
+    ],
+    "devDependencies": {
+        "tap-spec": "^4.1.1",
+        "tape": "^4.8.0"
+    },
+    "gitHead": "faa8ecbfa7a6291461bb016807205ce516c4c44e",
+    "bugs": {
+        "url": "https://github.com/terkelg/1d/issues"
+    },
+    "_id": "1d@0.1.0",
+    "_npmVersion": "5.6.0",
+    "_nodeVersion": "8.9.1",
+    "_npmUser": {
+        "name": "terkelg",
+        "email": "terkel@terkel.com"
+    },
+    "dist": {
+        "integrity": "sha512-NMFgUKF9XRvmfrKxT/H3ABg8zgxnIws605MC++t5dchPrZZ5weApz8gh15vVVF5+wYdlMASDCRlq/u/6l70RYw==",
+        "shasum": "a58d7e3484cec9bd36109bddcb3c06af418370f2",
+        "tarball": "https://registry.npmjs.org/1d/-/1d-0.1.0.tgz",
+        "fileCount": 4,
+        "unpackedSize": 7711,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEQCICYJdfM5+rbCjpWmSEB2LkwJQWRqV7kvarM1GvwBfbekAiBFOATQDKQ9ydySVwM6t+x2K5b5yqkZsyJ58S9KOO3HJA=="
+            }
+        ]
+    },
+    "maintainers": [
+        {
+            "name": "terkelg",
+            "email": "terkel@terkel.com"
+        }
+    ],
+    "directories": {},
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/1d_0.1.0_1518989671541_0.27612609339959393"
+    },
+    "_hasShrinkwrap": false
+}

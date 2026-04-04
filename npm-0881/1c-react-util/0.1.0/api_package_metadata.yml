@@ -1,0 +1,55 @@
+{
+    "name": "1c-react-util",
+    "version": "0.1.0",
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/wizawu/1c-react-util.git"
+    },
+    "main": "dist/index.js",
+    "types": "dist/index.d.ts",
+    "devDependencies": {
+        "@types/react": "^15.0.24",
+        "react": "^15.5.4"
+    },
+    "dependencies": {
+        "@types/react-dom": "^15.5.0",
+        "react-dom": "^15.5.4"
+    },
+    "gitHead": "d993b6187c98efbcbd57804e7b56cbfd77170489",
+    "bugs": {
+        "url": "https://github.com/wizawu/1c-react-util/issues"
+    },
+    "homepage": "https://github.com/wizawu/1c-react-util#readme",
+    "_id": "1c-react-util@0.1.0",
+    "scripts": {},
+    "_shasum": "bf5a6e92de5098b814aeec0745507153a9881c90",
+    "_from": ".",
+    "_npmVersion": "3.10.10",
+    "_nodeVersion": "6.10.2",
+    "_npmUser": {
+        "name": "wizawu",
+        "email": "wizawu@gmail.com"
+    },
+    "dist": {
+        "shasum": "bf5a6e92de5098b814aeec0745507153a9881c90",
+        "tarball": "https://registry.npmjs.org/1c-react-util/-/1c-react-util-0.1.0.tgz",
+        "integrity": "sha512-ELWEq6l2ZDfubtQ773koJbcL/IyqObeNkBUepNj3paUL0uzTlMUSJyZpqlQmss92mGHmSJ7hrBWQXHI4SJl6Aw==",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIFLWZGnJJi+8/g790BwzRu5syHY9YvblEGauqfu2vNeZAiEA1tOUpM7pyCv7j1zBoN3JB9LhtWGy7bm3hbz/Jw3jWmo="
+            }
+        ]
+    },
+    "maintainers": [
+        {
+            "name": "wizawu",
+            "email": "wizawu@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "packages-12-west.internal.npmjs.com",
+        "tmp": "tmp/1c-react-util-0.1.0.tgz_1495087730088_0.13724400871433318"
+    },
+    "deprecated": "Package no longer supported. Contact support@npmjs.com for more info."
+}

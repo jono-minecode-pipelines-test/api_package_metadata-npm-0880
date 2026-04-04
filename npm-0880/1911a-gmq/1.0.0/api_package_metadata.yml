@@ -1,0 +1,51 @@
+{
+    "name": "1911a-gmq",
+    "version": "1.0.0",
+    "description": "",
+    "main": "index.js",
+    "bin": {
+        "file-cli": "bin/index.js"
+    },
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": "",
+    "license": "ISC",
+    "dependencies": {
+        "commander": "^9.2.0",
+        "inquirer": "^8.2.4"
+    },
+    "_id": "1911a-gmq@1.0.0",
+    "_nodeVersion": "16.13.1",
+    "_npmVersion": "8.1.2",
+    "dist": {
+        "integrity": "sha512-gtTBjPqRmyupNQrwd+IZ/bMhhfDSgcqMXR4RfQQiJiEwubQ2wlhaQmTXJO2OOt1hqHQBrqa18L5YbugiFB6lRA==",
+        "shasum": "42b0208470a3103d71fcb6bcce6b21e0aecf8b83",
+        "tarball": "https://registry.npmjs.org/1911a-gmq/-/1911a-gmq-1.0.0.tgz",
+        "fileCount": 3,
+        "unpackedSize": 1885,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEYCIQDGbMUSnNTSDdU/vJkkyHfH5REMihJXcd+LkSLrG516ZgIhAOQnHTewSGtqoH7gEyYyfCxpgq/6rh5CX2SlrxFE3u+S"
+            }
+        ],
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v4.10.10\r\nComment: https://openpgpjs.org\r\n\r\nwsFzBAEBCAAGBQJijtA2ACEJED1NWxICdlZqFiEECWMYAoorWMhJKdjhPU1b\r\nEgJ2VmqWsg//dLfODHMGvTtEvsOZ6785Cpp3vSLQ24Ccf7z4aJc7UQhX1F6K\r\nncb3f1LIZ41FS8ySo1qTjLwzoeNUFKhatK3jswItXSGg/u6GUe5emLgW6QjE\r\nhqH7DPT2slZc4sXc4dckWfRm/TbHLjtN4mBoYQR2ilSopeoCQYVroeA/9cb7\r\nEf3AIJ829fxQIRaAdL/TI3sLPFhL3tFIwSXfW2Tfz3A8YwzlWmGWNnvdH+sN\r\nbr9Zh+LTH7bqnNQtwCyKb29N82kbKp7iAOiXNBgpJGZvK7nKBtgluKamg3yJ\r\npg1vO35s0+xzp/WA8QL1ZcZ0e6KSqHojYRu6tE8TnAGCgirXLieP8luD/ZF2\r\ngqqPVMvT3HDufNVTA69Ti0PJ22Pi2sIHDQ/0ZHY0lYHPvjX80upKs7qTCQl6\r\nZu8VO/keAzp+JBLq+SwCKPmhd1ok5GFqbnRPYxhZ6iJ9NUAUs6j09u19URzQ\r\nsjO1V+QtSxAYEeSLGCeQn5kbKCPCNr/hSTErSjtYCL3wHdfouHp98DWMq7y+\r\nxP272vjNpwGN2J7AZ5jZkL7nSmqq4Yt1B9UTLx+oST5prSeeRQzrQw92uzKZ\r\nLl3LAP04eCJomt10j6X1KjO9y06/qkYZs36hGvI51xDjgFRGLqE7ngo4y5u7\r\n5p5Ad5/eeBFyAYcysiwbePiO1FZIbOX5bTQ=\r\n=eq2d\r\n-----END PGP SIGNATURE-----\r\n"
+    },
+    "_npmUser": {
+        "name": "guomeiqi",
+        "email": "1193326934@qq.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "guomeiqi",
+            "email": "1193326934@qq.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/1911a-gmq_1.0.0_1653526581868_0.7086989714363108"
+    },
+    "_hasShrinkwrap": false
+}

@@ -1,0 +1,47 @@
+{
+    "name": "18visitcountries",
+    "version": "1.0.0",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "devDependencies": {
+        "@types/node": "^20.11.20"
+    },
+    "_id": "18visitcountries@1.0.0",
+    "gitHead": "d7bbd68f1cca2073a3cefa9fadcea852416f357d",
+    "_nodeVersion": "21.6.1",
+    "_npmVersion": "10.4.0",
+    "dist": {
+        "integrity": "sha512-TmFZIRCAJKMJOvcg1nY9nDRFkQZZ3I17aonq7RZXPUMiapyjN6lCtbUcuelwjryvfwzd/0vNzPklM0dEbZl02g==",
+        "shasum": "44f7d680ae354839413885d7ee58819c46156712",
+        "tarball": "https://registry.npmjs.org/18visitcountries/-/18visitcountries-1.0.0.tgz",
+        "fileCount": 4,
+        "unpackedSize": 14262,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEQCIBNm6yIKbbphbANnqFXX4RcKAzh5ltROQgSBMtZm5cCjAiBzj2wZfk9fo7bFtrskIPvz3C3O1BLT8pJpmocNiNoEFQ=="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "hajikhan110",
+        "email": "hajikhan110@yahoo.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "hajikhan110",
+            "email": "hajikhan110@yahoo.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/18visitcountries_1.0.0_1709033533826_0.36231993353901215"
+    },
+    "_hasShrinkwrap": false
+}

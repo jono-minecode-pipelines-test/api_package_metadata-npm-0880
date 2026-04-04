@@ -1,0 +1,51 @@
+{
+    "name": "1c-react-util",
+    "version": "1.0.0",
+    "description": "This package is no longer supported and has been deprecated. To avoid malicious use, npm is hanging on to the package name.",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/npm/deprecate-holder.git"
+    },
+    "author": "",
+    "license": "ISC",
+    "bugs": {
+        "url": "https://github.com/npm/deprecate-holder/issues"
+    },
+    "homepage": "https://github.com/npm/deprecate-holder#readme",
+    "gitHead": "26252b4ce518fdb10b0ce6caa6ea18f54997a023",
+    "_id": "1c-react-util@1.0.0",
+    "_shasum": "fe8973cbb3dc4881ecb6b9b4874d51ae1ac4c486",
+    "_from": ".",
+    "_npmVersion": "4.2.0",
+    "_nodeVersion": "7.10.0",
+    "_npmUser": {
+        "name": "ehsalazar",
+        "email": "ernie@npmjs.com"
+    },
+    "dist": {
+        "shasum": "fe8973cbb3dc4881ecb6b9b4874d51ae1ac4c486",
+        "tarball": "https://registry.npmjs.org/1c-react-util/-/1c-react-util-1.0.0.tgz",
+        "integrity": "sha512-PH+ctDZP3TOtbUbXdpf+iUV0xe+fHDGpd6ua+6hqkOuvhVq9XceYntwFiaeOJ9INFy8x/+G3Pblmg4J3cKo6ug==",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEQCIAzAz/rqgsn05F8RAz8RdyIZUnoAZ7voEP+lUGT4hUACAiBecnqYDef6bkLIpWY8M7pvoiCwsBwPVmSld7PDk5CTiw=="
+            }
+        ]
+    },
+    "maintainers": [
+        {
+            "email": "ernie@npmjs.com",
+            "name": "ehsalazar"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/1c-react-util-1.0.0.tgz_1496877535908_0.21321902656927705"
+    },
+    "deprecated": "Package no longer supported. Contact support@npmjs.com for more info."
+}

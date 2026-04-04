@@ -1,0 +1,55 @@
+{
+    "main": "src/index.js",
+    "scripts": {
+        "publish": "node bot-deploy.js",
+        "start": "node src/index.js"
+    },
+    "dependencies": {
+        "dotenv": "^4.0.0",
+        "express": "4.13.4",
+        "request": "^2.83.0",
+        "viber-bot": "^1.0.13",
+        "winston": "^2.4.0",
+        "winston-console-formatter": "^0.3.1"
+    },
+    "devDependencies": {
+        "eslint": "^2.10.1",
+        "moniker": "^0.1.2",
+        "nodeunit": "~0.10.2",
+        "prompt": "^1.0.0",
+        "shelljs": "^0.7.8"
+    },
+    "name": "1ib",
+    "version": "1.0.3",
+    "_id": "1ib@1.0.3",
+    "dist": {
+        "shasum": "630b4962afc4c20b3dc27f5853ab4bdceb2096c8",
+        "integrity": "sha512-vT/3rYGoyCOo1mBP+fGCHKUblhZw039p0yK5TsaI8czouoGVrlOYnhUARwwvibszew5hq5HsQDSbQQJebvXDdw==",
+        "tarball": "https://registry.npmjs.org/1ib/-/1ib-1.0.3.tgz",
+        "fileCount": 6,
+        "unpackedSize": 8507,
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.13\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJgc6e1CRA9TVsSAnZWagAArYQP/Ay51O/WBizvsA/Evvhh\ndymlBOtlhQ7/kVoYT3DOpZxbfo7mw+nNRPMVCXlK7wYpqsMtzQaPJNA7ngUW\n7TtqSF9lzgRTVea92nAAxOgVHG6pZ6O3z62JZCu+lRFHXq9AJZgO20zVHwNv\n8avhbEdH7iLtjSKgX4zvzoRTt4DLLWgnAKOM2DozgAtzSCtIG56TePx9lx6S\nuf4Jff9r+KnJvSdQCLwOzYbovT4vPttQN12N3ILE+cD1WtaPnrET5XxvTQaz\nayMQay3msbwN/6QcrCCC1nyCnrFoybgb++Cc7zxgxZeOlELyMny+QVpWfOE6\n5+MsiKFRyymZ63pSld5NwM2JwBDQq5OwUVArhOQwoX7z6hvBKQDYSOCFwNJk\n3RUZI43y0DXkmtKQSXUg5gWiVHyMnSOb2Zfpb0OoFenO+PEyUiTe3B0AY/bH\nGlhV5InQbumLknWDMWsoRua2Lb4vWFcteaqS22RwGwsppkQjkkafN9xW213m\nsK5V0IeNAK/9eyKas2lDGVc9vlZV2Rai+iFkCD1oJYB16xC8LQPNTdV+OZAj\nmI+S4UmURXZup16TfwN6eQUI30fHxKJvt2Bfw2poJsp1qp7Xef9D1W8GyHPc\nU0ZvCYObn0m3pWwLuTjGbzRZDV3oSpMarz8I5lJ34bxxyi95sRB/ifuLndW9\nSdCB\r\n=dhIf\r\n-----END PGP SIGNATURE-----\r\n",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEYCIQDwdY5c2fM67r4IjXscQT7Q/MO6xBZQJivlU8AdGzhyVwIhAKAZBz44xUWMzA5y+ibGHTfR7e3koESrxDwCtVNx0qua"
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "vsamaru",
+        "email": "vsamaru@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "vsamaru",
+            "email": "vsamaru@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/1ib_1.0.3_1618192308808_0.9206589322902738"
+    },
+    "_hasShrinkwrap": false
+}

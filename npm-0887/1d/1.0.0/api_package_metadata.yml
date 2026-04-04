@@ -1,0 +1,67 @@
+{
+    "name": "1d",
+    "version": "1.0.0",
+    "description": "Make multi-dimensional arrays as flat as a pancake",
+    "homepage": "https://github.com/terkelg/1d",
+    "main": "src/index.js",
+    "license": "MIT",
+    "author": {
+        "name": "Terkel Gjervig",
+        "email": "terkel@terkel.com",
+        "url": "https://terkel.com"
+    },
+    "scripts": {
+        "test": "tape test/*.js | tap-spec"
+    },
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/terkelg/1d.git"
+    },
+    "keywords": [
+        "array",
+        "flatten",
+        "flat",
+        "reduce"
+    ],
+    "devDependencies": {
+        "tap-spec": "^5.0.0",
+        "tape": "^4.13.2"
+    },
+    "gitHead": "77d9346ed7177b1dae5f6110ddf03703e69f54ed",
+    "bugs": {
+        "url": "https://github.com/terkelg/1d/issues"
+    },
+    "_id": "1d@1.0.0",
+    "_nodeVersion": "13.7.0",
+    "_npmVersion": "6.14.2",
+    "dist": {
+        "integrity": "sha512-tbRqgYsbsQMKcruZdrtcSY4XTYJzONML/BnxNxKWnW0ORYfNYEcZsr+dtKXYDO9iGP4DeEAHiu3gHCCqWwrvNA==",
+        "shasum": "bcf92942e8c2de4371a9eae19d250520c8d7467d",
+        "tarball": "https://registry.npmjs.org/1d/-/1d-1.0.0.tgz",
+        "fileCount": 4,
+        "unpackedSize": 3393,
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.4\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJeciGqCRA9TVsSAnZWagAAj6MQAJhNQi7i9gU4taXTTCt0\nquJN6cq9Az2tWmieH/j2ZmFw1gVpcNwn9XOwUynDLuumzMlEywglIURiNJ3n\nxfORugCRNPBkBFOIJzdajp5he8mXSBM4MeUqJYI2hJJkTAEu9jdEHEx+wFkQ\nB9Yvkwek6v27TaPo1dS5fW0X7iB4c/FJXRJfDhSrlpAxelFxahUV3wElQgjm\neZSfPpgIeP+J4dPE2xOTnM2rN6oNssN7oOdWbNPHQ2sZmUXolD0rPVE++7Eg\nuIxdI4oew++lxL1VfI9t6jZkmhBgPbtCm+bKm22fQB/FGiNYCg6v67YkY79l\nq4T6rAXxdNU/rBy9iaG1bxac4LS9vJAvrsxRlbZC0Rb3mCjw7Xn9GXcynohc\nOGIgGGO51Xq48QDuUDTe3Zqyx3jGxN224vuLrJg3p07IpZjtbfbP0b4JjzKA\nOMZtv2GTCtpXraVxzat6NtD890CoS5heXlFLkrzZZcx0HYmHwvGrv7cwOB3t\nArN6NMGVWGhHxgBUpepg/EDaiLeXqp/5XGyXbFAyig9Kc2KEkNJCap1PNB//\nng9corfSBhiMRHtnWQGfJwfKkaFmlCy/xQX+tI1nYwOKqSrkB+ozgBXs8XtP\n7ba0NVFgPnEp/d3tCIq7U0cwZWJ5Zf1yPbiYcwz/Bf0+GGIQlOrmxJ7EZsDK\n58OJ\r\n=PxO6\r\n-----END PGP SIGNATURE-----\r\n",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEYCIQC4Or0TFr46CSyn9g6ZchssUDwf8q54RLNC+1kHKMzuJQIhAMiITM0MHaHkAHGFou3f7KPuYApAX6WfefAR0whepwlS"
+            }
+        ]
+    },
+    "maintainers": [
+        {
+            "name": "terkelg",
+            "email": "terkel@terkel.com"
+        }
+    ],
+    "_npmUser": {
+        "name": "terkelg",
+        "email": "terkel@terkel.com"
+    },
+    "directories": {},
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/1d_1.0.0_1584538026401_0.26983213758342894"
+    },
+    "_hasShrinkwrap": false
+}
