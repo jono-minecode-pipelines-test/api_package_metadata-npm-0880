@@ -1,0 +1,45 @@
+{
+    "name": "-8080",
+    "version": "1.0.0",
+    "description": "",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo Yes"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "_id": "-8080@1.0.0",
+    "_nodeVersion": "16.3.0",
+    "_npmVersion": "7.15.1",
+    "dist": {
+        "integrity": "sha512-xNc2AA8bbUYzBFcPLa4WFD3ombwcZNDmPL/xM6gcmW7UTLwL1Fbvb1BQ+eu/JRRZ/+3mTsKW6OZgWU07fKpyXw==",
+        "shasum": "16faa8e387588b087eb72e46b0eae61e1f641c80",
+        "tarball": "https://registry.npmjs.org/-8080/-/-8080-1.0.0.tgz",
+        "fileCount": 1,
+        "unpackedSize": 208,
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.13\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJhsKrNCRA9TVsSAnZWagAANiIQAKHwNlmENixAWEbXl2C9\nWmH739Aaq11YtlDR8frAlRgkfBcojpahC/swNgPTDPyfgVd86mMlDu7xZyAo\n/3ydR2Z5W5EFVqyZpGbfsLoyEfaIZMY3KbzZCh/QINGmHX4bMZO/Ve6H4c1E\n3o+HMnq/5yjV113lnNbJTfwCjb/qBVdB8VP7gI+k8S8voyqG/afR1ZcfQiTU\nbzn4Fc9gM21mgSOy9LYJQU0szDv7tVsOevFfanly75worXNPuc9BgS3JF/I9\nzWhdOGsxCiIT6GkQNETgm5C16F76xitmQmzjIHfD8bPsIjzdDh1nuGKBLB33\npm2dZXZXhLT52ApddKZGwuk4JAz3WW7BNewAbpNpMc5pWzt49hPd3pPJb47D\n61xJBodNO+wGOEoL6oUe8k/QqHdIZm2OWbIze696zI8JKVVZMEdOYgwDYyEO\nXzZPPnOgsoj1wOdWpLygLDqelSf842UPFdzp4kLIiQ6+eiExPkeOTtAB1+Z5\n9+0iCka+c8NOjAR6iHOsij3gjOy25eKqBznS3VZHR6OmT7bi/ZFHJyoVD+sO\ngrdUQLYeAKbtDwGBUin78/O9gYFQOkuvKgoqwFpMt2kOejj6nnPFpHZ3yW64\nyEYHDx6HyInOGpKgYomHWCvcJnnVaDpK6g7GAkW0WeBzAADy36iQUZjHtVuE\nnEK/\r\n=TA9y\r\n-----END PGP SIGNATURE-----\r\n",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEQCIC7b4F+o9o6Co6tL1CKcNywmroAeEU72MsEu8FUQ6pWqAiAiw1zLW7tX45IUSEBGLJqNrNbaLj4IZk00v18h2/pvjA=="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "konghayao",
+        "email": "3446798488@qq.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "konghayao",
+            "email": "3446798488@qq.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/-8080_1.0.0_1638968013463_0.534403499787421"
+    },
+    "_hasShrinkwrap": false
+}

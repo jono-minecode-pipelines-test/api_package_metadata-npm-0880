@@ -1,0 +1,56 @@
+{
+    "name": "02-g_nasir-guest-verification-cli",
+    "version": "1.0.0",
+    "description": "we create guest verification invitation from this project",
+    "main": "index.js",
+    "type": "module",
+    "bin": {
+        "02-g_nasir-guest-verification-cli": "index.js"
+    },
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": {
+        "name": "Ghulam nasir"
+    },
+    "license": "MIT",
+    "dependencies": {
+        "chalk": "^5.3.0",
+        "inquirer": "^9.2.22"
+    },
+    "devDependencies": {
+        "@types/inquirer": "^9.0.7"
+    },
+    "_id": "02-g_nasir-guest-verification-cli@1.0.0",
+    "_nodeVersion": "20.10.0",
+    "_npmVersion": "10.2.3",
+    "dist": {
+        "integrity": "sha512-MPhJwB61hPA7LkHuYyyj7DPbxuKIulOnywCgTQuvcBe2AERMiNflH2UnYQ3T4frSOlOrjf6aMEzoN4VXvzBfGw==",
+        "shasum": "0684cb1145dd878ba637746d785e4d36706a4df7",
+        "tarball": "https://registry.npmjs.org/02-g_nasir-guest-verification-cli/-/02-g_nasir-guest-verification-cli-1.0.0.tgz",
+        "fileCount": 4,
+        "unpackedSize": 15548,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIFWjaEDvtk7fzkBddQf6myIgTiKkET9pzBTTVDrx3oJLAiEA4Zuz2RgI24TkH6KCuGspMNhtA+VwAgPRiSFUHjO9kyI="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "ghulam_nasir",
+        "email": "ghulamnasir30@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "ghulam_nasir",
+            "email": "ghulamnasir30@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/02-g_nasir-guest-verification-cli_1.0.0_1716413952432_0.007547380546098825"
+    },
+    "_hasShrinkwrap": false
+}

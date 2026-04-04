@@ -1,0 +1,55 @@
+{
+    "name": "0010-currency-converter",
+    "version": "1.0.0",
+    "description": "\"create a currency converter machine\"",
+    "main": "index.js",
+    "type": "module",
+    "bin": {
+        "0010-currency-converter": "app.js"
+    },
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": "",
+    "license": "MIT",
+    "dependencies": {
+        "chalk": "^5.3.0",
+        "inquirer": "^9.2.17"
+    },
+    "devDependencies": {
+        "@types/inquirer": "^9.0.7"
+    },
+    "_id": "0010-currency-converter@1.0.0",
+    "gitHead": "38390886a5686cb455357e12f3297769a7d99590",
+    "_nodeVersion": "20.11.0",
+    "_npmVersion": "10.2.4",
+    "dist": {
+        "integrity": "sha512-UQnpk5QXCrwTMio3wtIzzQ7tMZt8bUr5hK7LD+k/Q4Kdj7ocp8J+sYG7OoWguFvfF4kfZTg41BQVUh+XF2aLMQ==",
+        "shasum": "2819b2596bfbfc0fa47e63a724454c34bf0c7ad7",
+        "tarball": "https://registry.npmjs.org/0010-currency-converter/-/0010-currency-converter-1.0.0.tgz",
+        "fileCount": 5,
+        "unpackedSize": 14929,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIH19Yl4yWqBfxA8MdVXeUfK6pp3R7KuX8q1e7SHJLaTIAiEAtI0NO1feIRDfloAUo2NYjGvijd6aJ23PSDK/bxrvCJg="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "muhammadayaz",
+        "email": "shamirsyed354@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "muhammadayaz",
+            "email": "shamirsyed354@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/0010-currency-converter_1.0.0_1712427589642_0.9605453602934937"
+    },
+    "_hasShrinkwrap": false
+}
